@@ -67,6 +67,9 @@
                         <li id="menu-item-25689" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-25689">
                           <a href="branches.php">buddhist Branches</a>
                         </li>
+                        <li id="menu-item-25689" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-25689">
+                          <a href="enlightenment.php">Place of Enlightenment</a>
+                        </li>
                       </ul>
                     </li>
                     <!-- <li id="menu-item-6147" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-6147">
