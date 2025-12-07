@@ -961,8 +961,8 @@
       <div class="elementor-element elementor-element-524b41f e-flex e-con-boxed e-con e-parent" data-id="524b41f" data-element_type="container">
         <div class="e-con-inner">
           <div class="text-black fs-4 my-2 p-2 story">
-            <div class=" p-5 mb-2" style="background-color: #faf3e1;">
-              <h1>The Story of King Bimbisara</h1><br>
+            <div class=" p-3 mb-2" style="background-color: #faf3e1;">
+              <h1 class="fs-1">The Story of King Bimbisara</h1><br>
               <h2>Story: How Bimbisara Became a True Follower of Buddha</h2>
               <p>More than 2,500 years ago, in the ancient kingdom of Magadha, ruled a wise and powerful king named Bimbisara. He was admired for his intelligence, justice, and peaceful rule. But despite having wealth, fame, and power, there was still a question in his heart:
               <div>

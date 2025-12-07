@@ -96,7 +96,7 @@
                     Read More
                   </button>
                 </p>
-                <div class="d-flex align-items-center icon">
+                <div class="d-flex align-items-center Picon">
                 </div>
               </div>
             </div>
@@ -123,7 +123,7 @@
                     Read More
                   </button>
                 </p>
-                <div class="d-flex align-items-center icon">
+                <div class="d-flex align-items-center Picon">
                 </div>
               </div>
             </div>
@@ -144,7 +144,7 @@
                     Read More
                   </button>
                 </p>
-                <div class="d-flex align-items-center icon">
+                <div class="d-flex align-items-center Picon">
                 </div>
               </div>
             </div>
@@ -173,7 +173,7 @@
                     Read More
                   </button>
                 </p>
-                <div class="d-flex align-items-center icon">
+                <div class="d-flex align-items-center Picon">
                 </div>
               </div>
             </div>
@@ -194,7 +194,7 @@
                     Read More
                   </button>
                 </p>
-                <div class="d-flex align-items-center icon">
+                <div class="d-flex align-items-center Picon">
                 </div>
               </div>
             </div>
@@ -222,7 +222,7 @@
                     Read More
                   </button>
                 </p>
-                <div class="d-flex align-items-center icon">
+                <div class="d-flex align-items-center Picon">
                 </div>
               </div>
             </div>
@@ -248,7 +248,7 @@
                     Read More
                   </button>
                 </p>
-                <div class="d-flex align-items-center icon">
+                <div class="d-flex align-items-center Picon">
                 </div>
               </div>
             </div>
@@ -270,7 +270,7 @@
                     Read More
                   </button>
                 </p>
-                <div class="d-flex align-items-center icon">
+                <div class="d-flex align-items-center Picon">
                 </div>
               </div>
             </div>
@@ -294,7 +294,7 @@
                     Read More
                   </button>
                 </p>
-                <div class="d-flex align-items-center icon">
+                <div class="d-flex align-items-center Picon">
                 </div>
               </div>
             </div>
@@ -770,7 +770,7 @@
   <?php require("common/foot.php"); ?>
 
   <script>
-    let icon = document.getElementsByClassName("icon")
+    let icon = document.getElementsByClassName("Picon")
     for (let i = 0; i < icon.length; i++) {
       icon[i].innerHTML = ` <a href="#" class="btn">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" style="width: 30px;">

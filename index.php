@@ -64,13 +64,16 @@
           <div id="carouselExample" class="carousel slide">
             <div class="carousel-inner">
               <div class="carousel-item active">
-                <img src="./assets/img/gphoto1.webp" class="d-block w-100" alt="...">
+                <img src="./assets/img/gphoto8.webp" class="d-block w-100" alt="...">
               </div>
               <div class="carousel-item">
                 <img src="./assets/img/gphoto2.webp" class="d-block w-100" alt="...">
               </div>
               <div class="carousel-item">
-                <img src="./assets/img/gphoto8.webp" class="d-block w-100" alt="...">
+                <img src="./assets/img/gphoto3.webp" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item">
+                <img src="./assets/img/gphoto1.webp" class="d-block w-100" alt="...">
               </div>
             </div>
             <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">

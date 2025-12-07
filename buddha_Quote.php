@@ -116,7 +116,7 @@
       if (i == 0) {
         innerhtml += `<div class="row">`
       }
-      innerhtml += `  <div class="col col-md-4">
+      innerhtml += `  <div class="col-md-4">
         <div class="card my-2 text-center">
           <img src="./assets/img/buddhaImg.png" class="card-img-top" alt="..." style="height: 280px; object-fit:cover;">
           <div class="card-body">

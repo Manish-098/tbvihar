@@ -1185,31 +1185,46 @@
     <div class="breadcrumb-wrapper section-padding bg-cover navbar-" style="background-image: url('wp-content/uploads/2025/10/image-52-16.png');">
       <div class="container">
         <div class="page-heading">
-          <div class='breadcrumb-sub-title'>
-            <h1 class="wow fadeInUp" data-wow-delay=".3s">About </h1>
+          <div class="breadcrumb-sub-title">
+            <h1 class="wow fadeInUp" data-wow-delay=".3s" style="visibility: visible; animation-delay: 0.3s; animation-name: fadeInUp;">Donation</h1>
           </div>
           <ul class="page-list">
             <li>
               <a href="index.html">Home</a>
             </li>
             <li>
-              <span>About</span>
+              <span>Donation</span>
             </li>
           </ul>
         </div>
       </div>
     </div>
-  </div>
-  <div class="container my-3">
-    <h2 class="fw-bold">Donation</h2>
-    <div class="d-flex gap-4 my-2 flex-md-row flex-column">
-      <div class="card w-md-75 w-50">
-        <img src="./assets/img/ScannerForDonation.jpeg" class="card-img-top" alt="...">
-      </div>
-      <div class=" card" style="width: 100%;">
-        <div class="card-body">
-          <h5 class="card-title">Give Donation</h5>
-          <p class="card-text">
+    <div class="container my-3">
+      <div class="row ">
+        <div class="col-md-4">
+          <h3 class="fw-bold fs-3 mb-3">Scan & Donate</h3>
+          <img src="./assets/img/ScannerForDonation.jpeg" class="card-img-top mb-3" alt="..." style="width: 50%;">
+          <h3 class="fw-bold fs-3 mb-3">To Continue do help</h3>
+          <img src="./assets/img/gphoto1.webp" class="card-img-top mb-3 " alt="...">
+          <img src="./assets/img/gphoto2.webp" class="card-img-top mb-3" alt="...">
+          <img src="./assets/img/gphoto3.webp" class="card-img-top mb-3" alt="...">
+          <img src="./assets/img/gphoto4.webp" class="card-img-top mb-3" alt="...">
+        </div>
+        <div class="col-md-8 text-black fs-5 p-3 ">
+          <h3 class="fw-bold mb-3 fs-3">Donate & Support</h3>
+          <p>✨ Social work is carried out under the auspices of the Trirashmi Buddha Vihar Charitable Trust. You can also become a part of this social work by sponsoring the following activities and become a part of the charitable work.</p>
+          <p><b class="text-danger">Note:</b>&nbsp; &nbsp; You can sponsor as many children's fees as you wish, according to your convenience. Your efforts will help poor and helpless children receive a good education.</p>
+          <p>✨ The Lord Gautam Buddha Trust periodically provides food, clothing, study materials, and sports equipment to orphaned, destitute, and disabled children. You can also sponsor this work.
+          <ul>
+            <li>✨ 1 day food for 60 children: Rs 12,000/-</li>
+            <li>✨ Sports equipment for 60 children: Rs 18,500/-</li>
+            <li>✨ Study material for 60 children: Rs 25,000/-</li>
+            <li>✨ Clothing for 60 children: Rs 24,000/- </li>
+          </ul>
+          </p>
+
+          <p><b class="text-danger">Note:</b>&nbsp; &nbsp;A total of 60 children live at one facility. There are several such facilities in Ahmedabad, supported by the Trirashmi Buddha Vihar Charitable Trust.</p>
+          <br>
           <p> ✨ Giving is the greatest act of compassion.</p>
           <p> ✨ Dana (charity) purifies the heart." — Buddha</p>
           <p> ✨ A small act of kindness can change many lives.</p>
@@ -1220,34 +1235,13 @@
           <p> ✨ Your generosity becomes someone's hope.</p>
           <p> ✨ Give not because you have much, but because you care.</p>
           <p> ✨ When we share, happiness multiplies.</p>
-          </p>
+          <p> ✨Your small contribution can help spread the teachings of Lord Buddha.</p>
         </div>
       </div>
     </div>
   </div>
 
-  <div class="container my-3">
-    <div class="d-flex gap-4 my-2 flex-md-row flex-column">
-      <div class="card w-md-75 w-50">
-        <img src="./assets/img/activities.jpeg" class="card-img-top" alt="...">
-      </div>
-      <div class=" card" style="width: 100%;">
-        <div class="card-body">
-          <h5 class="card-title">Give Donation</h5>
-          <p class="card-text">
-          <p> ✨Your small contribution can help spread the teachings of Lord Buddha.</p>
-          <p> ✨Your donation towards the path of Buddha is a gift of compassion and kindness.
-            Even a small contribution can bring light into someone's life</p>
-          <p> ✨ We humbly request your support to help spread the teachings and message of Lord Buddha.</p>
-          <p> ✨ Your donation will be used for religious service, education, and the upliftment of society.</p>
-          <p> ✨ Your generous financial support to spread the message of peace, compassion, and wisdom taught by Lord Buddha is highly appreciated.</p>
-          <p> ✨ The one who practices compassion gives the greatest offering — Lord Buddha.
-            Your donation is a true reflection of compassion and love.</p>
-          </p>
-        </div>
-      </div>
-    </div>
-  </div>
+
   <!-- #content -->
   <footer class="footer-section footer-bg">
     <div class="container">

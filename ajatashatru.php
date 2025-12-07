@@ -961,8 +961,8 @@
       <div class="elementor-element elementor-element-524b41f e-flex e-con-boxed e-con e-parent" data-id="524b41f" data-element_type="container">
         <div class="e-con-inner">
           <div class="text-black fs-4 my-2 p-2 story">
-            <div class=" p-5 mb-2" style="background-color: #faf3e1;">
-              <h1>The Story of King Ajatashatru and Buddhism</h1><br>
+            <div class=" p-3 mb-2" style="background-color: #faf3e1;">
+              <h1 class="fs-1">The Story of King Ajatashatru and Buddhism</h1><br>
               <h2>A Painful Beginning</h2>
               <p>Ajatashatru was the son of King Bimbisara, a devoted follower of Gautam Buddha.
                 Under the influence of an ambitious monk named Devadatta, Ajatashatru was misled. Devadatta told him:

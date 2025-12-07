@@ -960,8 +960,8 @@
       <div class="elementor-element elementor-element-524b41f e-flex e-con-boxed e-con e-parent" data-id="524b41f" data-element_type="container">
         <div class="e-con-inner">
           <div class="text-black fs-4 my-2 p-2 story">
-            <div class="p-5 mb-2" style="background-color: #faf3e1;">
-              <h1>Story of King Ashoka</h1><br>
+            <div class="p-3 mb-2" style="background-color: #faf3e1;">
+              <h1 class="fs-1">Story of King Ashoka</h1><br>
               <h2>Story: How Ashoka Became a True Follower of Buddha</h2>
               <p>More than 2,300 years ago, India was ruled by a powerful and ambitious prince named Ashoka, the grandson of Chandragupta Maurya. Ashoka was brave, clever, and fierce. From a young age, he wanted to become the strongest emperor the world had ever seen.
                 When he finally became king in 268 BCE, he decided to expand his empire across all of India. His armies marched from region to region, defeating many kingdoms. But there was one land that changed his life forever — Kalinga.
