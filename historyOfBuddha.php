@@ -942,7 +942,7 @@
         <div class="e-con-inner">
           <div class="container my-3 mx-2 ">
             <div class="text-black fs-4 ">
-              <img src="./assets/img/Buddhababy.png" alt="" style="border-radius:70%; width:6%; ">
+              <img src="./assets/img/Buddhababy.png" alt="" style="border-radius:50%; width:15%; float:left; ">
               <div style="text-align: justify; margin-right:5px;">
                 The Life Story of Buddha
                 More than 2,500 years ago, in the ancient Shakya kingdom, there was a city named Kapilvastu (present-day Nepal/India border). On a peaceful spring day in 563 BCE, Queen Maya Devi gave birth to a son in the beautiful garden of Lumbini. The child was named Siddhartha Gautama. It is said that as soon as he was born, wise sages predicted that this child would one day become either a great Chakravarti king or a spiritual leader who would guide humanity to liberation.
@@ -988,7 +988,7 @@
                 On the full moon night in 483 BCE, Buddha entered Mahaparinirvana, leaving behind not only teachings but a timeless path to peace and enlightenment.
               </div>
               <div class="d-flex justify-content-end align-items-center mb-5">
-                <img src="./assets/img/buddhaDeath.png" alt="" style="border-radius:50%; width:10%; margin-right:60px; ">
+                <img src="./assets/img/buddhaDeath.png" alt="" style="border-radius:50%; width:30%; ">
               </div>
 
             </div>

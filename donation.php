@@ -1201,7 +1201,7 @@
     </div>
     <div class="container my-3">
       <div class="row ">
-        <div class="col-md-4">
+        <div class="col-md-5">
           <h3 class="fw-bold fs-3 mb-3">Scan & Donate</h3>
           <img src="./assets/img/ScannerForDonation.jpeg" class="card-img-top mb-3" alt="..." style="width: 50%;">
           <h3 class="fw-bold fs-3 mb-3">To Continue do help</h3>
@@ -1209,8 +1209,13 @@
           <img src="./assets/img/gphoto2.webp" class="card-img-top mb-3" alt="...">
           <img src="./assets/img/gphoto3.webp" class="card-img-top mb-3" alt="...">
           <img src="./assets/img/gphoto4.webp" class="card-img-top mb-3" alt="...">
+          <div class="text-black">
+            <h3 class="fw-bold">For Sponsor / Donation / Support</h3>
+            <p> NAME : TRIRASHMI BUDDHA VIHAR CHARITABLE TRUST</p>
+            <img src="./assets/img/ScannerForDonation.jpeg" class="card-img-top mb-3" alt="..." style="width: 50%;">
+          </div>
         </div>
-        <div class="col-md-8 text-black fs-5 p-3 ">
+        <div class="col-md-7 text-black fs-5 p-3 ">
           <h3 class="fw-bold mb-3 fs-3">Donate & Support</h3>
           <p>✨ Social work is carried out under the auspices of the Trirashmi Buddha Vihar Charitable Trust. You can also become a part of this social work by sponsoring the following activities and become a part of the charitable work.</p>
           <p><b class="text-danger">Note:</b>&nbsp; &nbsp; You can sponsor as many children's fees as you wish, according to your convenience. Your efforts will help poor and helpless children receive a good education.</p>
