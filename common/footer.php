@@ -94,10 +94,10 @@
                   <a href="about.php">About</a>
                 </li>
                 <li id="menu-item-32286" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-32286">
-                  <a href="services.php">Services</a>
+                  <a href="activities.php">Activities</a>
                 </li>
                 <li id="menu-item-26288" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-26288">
-                  <a href="gallery.php">Gallery</a>
+                  <a href="photo.php">Gallery</a>
                 </li>
                 <li id="menu-item-26286" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-26286">
                   <a href="contact.php">Contact</a>

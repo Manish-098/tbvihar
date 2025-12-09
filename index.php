@@ -4,6 +4,13 @@
 
 <head>
   <?php require("common/head.php"); ?>
+  <style>
+    @media (max-width: 767px) {
+      .elementor-9322 .elementor-element.elementor-element-c954042 {
+        padding: 0px 0px 15px 0px !important;
+      }
+    }
+  </style>
 </head>
 
 <body class="home wp-singular page-template page-template-elementor_header_footer page page-id-9322 wp-embed-responsive wp-theme-peacealign elementor-default elementor-template-full-width elementor-kit-8 elementor-page elementor-page-9322">
@@ -1689,7 +1696,7 @@
   <!--End Bootstrap Model -->
 
   <!-- Start Another Bootstrap Model -->
-  <div class="modal fade" id="myModal" tabindex="-1" aria-labelledby="myModalLabel" aria-hidden="true">
+  <!-- <div class="modal fade" id="myModal" tabindex="-1" aria-labelledby="myModalLabel" aria-hidden="true">
     <div class="modal-dialog " role="document">
       <div class="modal-content">
         <div class="modal-header">
@@ -1725,7 +1732,7 @@
         </div>
       </div>
     </div>
-  </div>
+  </div> -->
 
 
 

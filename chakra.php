@@ -13,7 +13,7 @@
   <style>
     .ashoka-chakra {
       font-family: "Georgia", serif;
-      max-width: 940px;
+      max-width: 100%;
       margin: 20px auto;
       padding: 20px;
       background: #faf3e0;
@@ -963,19 +963,18 @@
           <p class="text d-none d-lg-block"> We understand better that enim ad minim veniam, consectetur adipis cing elit, sed do </p>
           <div class="mobile-menu fix mb-3"></div>
           <div class="header-button mt-4">
-            <a href="#" class="theme-bttnn text-center">
+            <!-- <a href="#" class="theme-bttnn text-center">
               <span> Buy Now
-                <!-- <i class="fas fa-arrow-right"></i>   -->
               </span>
-            </a>
+            </a> -->
           </div>
           <div class="offcanvas__contact">
             <h4>Contact Info</h4>
             <div class="header-button mt-4">
-              <a href="#" class="theme-btn text-center">
+              <!-- <a href="#" class="theme-btn text-center">
                 <span> Buy Now <i class="fa-solid fa-arrow-right-long"></i>
                 </span>
-              </a>
+              </a> -->
             </div>
           </div>
         </div>
@@ -1016,20 +1015,14 @@
     <div data-elementor-type="wp-page" data-elementor-id="4186" class="elementor elementor-4186" data-elementor-post-type="page">
       <div class="elementor-element elementor-element-524b41f e-flex e-con-boxed e-con e-parent" data-id="524b41f" data-element_type="container">
         <div class="e-con-inner">
-          <div class="container my-3 mx-2 text-black">
-            <!-- Ashoka Chakra - 24 Principles (HTML fragment)
-     This fragment intentionally omits <html>, <head>, and <body> tags as requested.
-     You can paste this directly into an HTML document's body or use it inside a component.
--->
-            <section class="ashoka-chakra">
-              <!-- Ashoka Chakra - 24 Principles (HTML fragment)
-     This fragment intentionally omits <html>, <head>, and <body> tags as requested.
-     You can paste this directly into an HTML document's body or use it inside a component.
--->
-              <section class="ashoka-chakra">
+          <div class="text-black">
+            <div class="row my-3 mx-2">
+              <div class="col-md-12 ashoka-chakra">
+                <div class="" style="text-align: center;">
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Ashoka_Chakra.svg" alt="Ashoka Chakra" class="chakra-img" style="width: 20%;" />
+                </div>
                 <div class="d-flex justify-content-between">
                   <h2 class="fw-bold">Ashoka Chakra — 24 Principles</h2>
-                  <img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Ashoka_Chakra.svg" alt="Ashoka Chakra" class="chakra-img" style="width: 20%;" />
                 </div>
                 <p class="fs-4">
                   The <strong>24 spokes of the Ashoka Chakra</strong> represent the <em>24 virtues (principles of life)</em>
@@ -1175,6 +1168,8 @@
                   <li>It represents <strong>movement and progress</strong>.</li>
                   <li>It teaches: <em>“If you stop moving, you will fall — life must keep progressing.”</em></li>
                 </ul>
+              </div>
+            </div>
           </div>
         </div>
       </div>
