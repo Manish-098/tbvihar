@@ -1693,15 +1693,35 @@
     <div class="modal-dialog " role="document">
       <div class="modal-content">
         <div class="modal-header">
-          <h5 class="modal-title" id="myModalLabel">Welcome!</h5>
+          <h5 class="modal-title" id="myModalLabel">Inquiry Form</h5>
           <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
         </div>
-        <div class="modal-body text-danger">
-          This is an automatically appearing modal.
-          Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        <div class="modal-body text-black">
+          <form>
+            <div class="mb-3">
+              <label for="name" class="form-label">Name</label>
+              <input type="text" class="form-control" id="name" name="name" required>
+
+            </div>
+            <div class="mb-3">
+              <label for="phone" class="form-label">Phone</label>
+              <input type="text" class="form-control" id="phone" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="email" class="form-label">email</label>
+              <input type="email" class="form-control" id="email">
+            </div>
+            <div class="mb-3">
+              <label for="forpurpose" class="form-label">For Purpose</label>
+              <textarea class="form-control" id="forpurpose"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="submit">Submit</button>
+          </form>
         </div>
         <div class="modal-footer">
-          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-secondary" id="closebtn" data-bs-dismiss="modal">Close</button>
         </div>
       </div>
     </div>
@@ -1725,6 +1745,25 @@
     document.addEventListener('DOMContentLoaded', function() {
       var myModal = new bootstrap.Modal(document.getElementById('myModal'));
       myModal.show();
+    });
+
+    document.getElementById("submit").addEventListener("click", function(event) {
+      event.preventDefault(); // stop default form submit
+
+      // --> Add optional validation (if needed)
+      let name = document.getElementById("name").value.trim();
+      let phone = document.getElementById("phone").value.trim();
+
+      if (name === "" || phone === "") {
+        alert("Please fill required fields.");
+        return;
+      }
+
+      // Close modal
+      document.querySelector("#closebtn").click();
+
+      // Show message (optional)
+      alert("Form submitted successfully!");
     });
   </script>
 </body>
