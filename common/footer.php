@@ -30,9 +30,6 @@
                   </a>
                 </li>
                 <li>
-                  <a href="#">
-                    <i class="fab fa-linkedin-in"></i>
-                  </a>
                 </li>
               </ul>
             </div>

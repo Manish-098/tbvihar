@@ -77,8 +77,8 @@
     </div>
     <div id="content" class="site-content py-4">
       <div class="container my-3">
-        <h3 class="mb-2">बुद्ध सासनं चिरं तिट्ठतु ।
-          [बुद्ध शासन कायम रहे ।]
+        <h3 class="mb-2">Buddha Sasanam Chiram Tithattu.
+          [May Buddha's rule continue.]
         </h3>
         <div class="row gy-3">
           <div class="col-sm-6">
@@ -86,12 +86,12 @@
               <div class="card-body">
                 <h5 class="card-title ">
                   <q>
-                    <p> ये च बुद्धा अतीता च ये च बुद्धा अनागता।</p>
-                    <p> पच्चुपन्ना च ये बुद्धा अहं वन्दामि सब्बदा।।</p>
+                    <p> and those who are Buddhas of the past and those who are Buddhas of the future.</p>
+                    <p> I always salute the Buddhas who are fivefold.</p>
                   </q>
                 </h5>
                 <p class="card-text fw-bold">
-                  बुद्धत्व प्राप्ति के बाद एक बार भगवान बुद्ध राजगृह में अपने विशाल संघ के साथ विहार कर रहे थे। तब महाराज शुद्धोदन ने उन्हें कपिलवस्तु आमंत्रित करने के लिए एक दूत भेजा। राजगृह पहुँच कर वो दूत भगवान के धम्म प्रभाव में प्रव्रजित होकर संघ में सम्मिलित हो गए। बहुत दिनों तक कोई समाचार नहीं आया, तो महाराज ने दूसरा दूतमण्डल भेजा। वो भी प्रव्रजित होकर भगवान के पावन संघ में शामिल हो गए। इस प्रकार कई दूत मण्डलों को निमंत्रण के लिए भेजने के विफल प्रयासों के बाद महाराज शुद्धोदन ने अपने सबसे विश्वसनीय आमात्य एवं सिद्धार्थ के बालसखा कालु उदायी को भेजा। कालु उदायी ने कहा- महाराज, एक शर्त पर जाऊंगा, कि मुझे भी प्रव्रज्या की अनुमति मिले<b>...</b>
+                  Once, after attaining enlightenment, Lord Buddha was residing in Rajgrih with his large congregation. King Shuddhodhan sent an emissary to invite him to Kapilvastu. Upon reaching Rajgrih, the emissary, under the influence of the Lord's Dhamma, embraced monasticism and joined the Order. When no news arrived for several days, the King sent another delegation. They too embraced monasticism and joined the Lord's holy Order. After several failed attempts to send emissaries, King Shuddhodhan sent his most trusted minister and Siddhartha's childhood friend, Kalu Udayi. Kalu Udayi said, "Your Majesty, I will go on one condition: that I too be granted permission to renounce monasticism."<b>...</b>
                   <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#model" id="btn1" onclick="showmsg(1)">
                     Read More
                   </button>
@@ -107,16 +107,16 @@
               <div class="card-body">
                 <h5 class="card-title">
                   <q>
-                    <p> [ विमुक्ति रत्न ] </p>
+                    <p> [Vimukti Ratna] </p>
                   </q>
                 </h5>
                 <p class="card-text fw-bold">
-                  महाराज मिलिन्द ने भन्ते नागसेेन से पुछा- "भगवान का विमुक्ति रत्न क्या है?"
+                  Maharaj Milind asked Bhante Nagasena - "What is the Vimukti Ratna of God?"
                   <br><br>
-                  “महाराज! विमुक्ति-रत्न अर्हत-पद को कहते हैं। अर्हत हो कर भिक्खु विमुक्ति-रत्न से शोभित हो जाता है।
+                  Your Majesty! The jewel of liberation is the state of arhatship. Upon attaining arhatship, a monk is adorned with the jewel of liberation.
                   <br><br>
-                  "महाराज! जैसे कोई पुरुष मोती, मणि, सोने और मूंगे के आभूषणों से आभूषित हो। अगर, तगर, तालिसक, लाल चन्दन इत्यादि के लेप से अपने गात्र को सुगन्धित बना ले।
-                  नाग, पुनाग, साल सलल, चम्पक, जूही, अतिमुक्तक, गुलाब, कमल, मालती, मल्लिका इत्यादि फूलों के हार से अपने को सजा ले।
+                  Maharaja! Just as a man is adorned with ornaments of pearls, gems, gold and coral, make your body fragrant with pastes of agarwood, tagar, talisak, red sandalwood, etc.
+                  Adorn yourself with garlands of flowers like nag, punag, sal salal, champak, juhi, atimuktaka, rose, lotus, malati, mallika, etc.
 
                   <b>...</b>
                   <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#model" id="btn2" onclick="showmsg(2)">
@@ -134,11 +134,11 @@
               <div class="card-body">
                 <h5 class="card-title">
                   <q>
-                    <p> [देवानांप्रिय प्रियदर्शी सम्राट अशोक सर्वोत्तम धम्म प्रचारक] </p>
+                    <p> [Devnanapriya Priyadarshi Emperor Ashoka, the best preacher of Dhamma] </p>
                   </q>
                 </h5>
                 <p class="card-text fw-bold">
-                  गौतम बुद्ध न कपोलकल्पित है या न किसी धूर्त लोगों की कलम से निकले हुए है। भगवान  बुद्ध और उनके धम्म को संरक्षित रखने के लिए देवानांप्रिय प्रियदर्शी सम्राट अशोक ने जो कदम उठाए उनकी बदोलत आज भगवान बुद्ध और उनके धम्म को कोई कल्पित नहि कह सकता है। अपने विशाल साम्राज्य में अशोक ने 84000 स्तूप बनवाए और बुद्ध के धम्म स्कंंधों को शीलापट व शीला स्तंभ पर अभिलेख खुदवाए।
+                  Gautam Buddha is neither imaginary nor a work of artful people. Due to the steps taken by the Devanampriya Priyadarshi Emperor Ashoka to preserve the Buddha and his Dhamma, no one can call Lord Buddha and his Dhamma imaginary today. Ashoka built 84000 stupas in his vast empire and had the Buddha's Dhamma Skandhas engraved on stone slabs and stone pillars.
                   <b>...</b>
                   <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#model" id="btn3" onclick="showmsg(3)">
                     Read More
@@ -155,19 +155,19 @@
               <div class="card-body">
                 <h5 class="card-title">
                   <q>
-                    <p>[बोधिपक्षिय धम्म]</p>
+                    <p>[Bodhipakshiya Dhamma]</p>
                   </q>
                 </h5>
                 <p class="card-text fw-bold">
-                  बोधिपक्षिय धम्म कितने है?
+                  How many Bodhipakshya Dhammas are there?
                   <br>
-                  बोधिपक्षिय धम्म 37 है।
+                  The Bodhipakṣīya Dhamma is 37.
                   <br>
-                  कौन से 37?
+                  Which 37?
                   <br>
-                  (1) चार सतीपठ्ठान:<br>
-                  - कायानुपस्सी - कायानुदर्शन
-                  - वेदनानुपस्सी - वेदनानुदर्शन -
+                  (1) The Four Satipatthanas:<br>
+                  - kayanupassi - kayanudarshan
+                  - Vedananupassi - Vedananudarshana
                   <b>...</b>
                   <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#model" id="btn4" onclick="showmsg(4)">
                     Read More
@@ -184,11 +184,11 @@
               <div class="card-body">
                 <h5 class="card-title">
                   <q>
-                    <p>[दूसरों की निंदा करने वाला एकाग्रता प्राप्त नहीं कर सकता है।] </p>
+                    <p>[One who criticizes others cannot attain concentration.] </p>
                   </q>
                 </h5>
                 <p class="card-text fw-bold">
-                  अनाथपिण्डिक के द्वारा बनाया गया जेतवन विहार में तथागत विहार करते थे। उस समय एक युवक ने प्रव्रज्या ग्रहण की और उसका नाम तिस्स रखा गया। तिस्स को दूसरे की निंदा करने की बुरी आदत थी। वह अनाथपिण्डिक  और  विशाखा  जैसे महादानियों की भी निंदा करता था। कारण हो या ना हो वह दूसरे की निंदा करना चुकता नहीं था। वह निंदा करने का कारण खोज लेता था। कोई कारण न मिले तो स्वयं कारण निर्मित कर लेता था। कोई  दान दे, तो निंदा करता था और  कोई दान दे तो कहता,-" अरे! यह भी कोई दान है! दान देना सीखना हो तो मेरे परिवार  से सीखो।" वह अपने परिवार की प्रशंसा में लगा रहता, शेष सारे संसार की निंदा।
+                  Tathagata used to stay in Jetavana monastery built by Anathapindika. At that time a young man took up renunciation and his name was Tissa. Tissa had a bad habit of criticizing others. He used to criticize even great donors like Anathapindika and Visakha. Whether there was a reason or not, he never stopped criticizing others. He used to find a reason to criticize. If he did not find any reason, he used to create a reason himself. If someone gave a donation, he used to criticize and if someone gave a donation, he used to say, - "Hey! Is this even a donation! If you want to learn how to give donation, then learn from my family." He used to be busy praising his family and criticizing the rest of the world.
                   <b>...</b>
                   <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#model" id="btn5" onclick="showmsg(5)">
                     Read More
@@ -205,18 +205,19 @@
               <div class="card-body">
                 <h5 class="card-title">
                   <q>
-                    <p>[भन्ते भगवान! क्या आप सब पर समान रूप से करूणा भाव रखते हैं?]</p>
+                    <p>[Bhante Bhagwan, do you have equal compassion for everyone?]</p>
                   </q>
                 </h5>
                 <p class="card-text fw-bold">
-                  भगवान गौतमबुद्ध से प्रश्न पूछा गया कि क्या आप सब पर समान रूप से करूणा भाव रखते हैं, यदि हां तो किसी को बहुत लाभ होता है, किसी को मध्यम तो कोई कोई धर्म लाभ से वंचित रह जाता है, ऐसा क्यों? आपकी मंगलमय करूणा का प्रभाव सब पर एक जैसा क्यों नहीं होता?
+                  Lord Gautama Buddha was asked, "Do you show equal compassion to everyone? If so, why do some receive great benefits, some moderate, and some remain deprived of religious benefits? Why doesn't your auspicious compassion have the same effect on everyone?"
 
-                  भगवान ने उसे एक किसान का उदाहरण देते हुए समझाया कि उसके पास तीन तरह की जमीन है—
-                  1) बहुत उपजाऊ
-                  2) मध्यम उपजाऊ
-                  3) बिल्कुल उसर-बंजर।<br>
-                  ऐसे में वह सबसे पहले उपजाऊ जमीन पर बीज डालता है, उसके बाद मध्यम में और सबसे अंत में उसर-बंजर में। बीज
-                  वही है और उतनी ही मेहनत और लगन से डाला जाता है। लेकिन फसल एक सी नहीं होती।
+                  God explained to him by giving the example of a farmer who had three types of land –
+                  1) Very fertile
+
+                  2) Moderately fertile
+
+                  3) Completely barren.<br>
+                  In this case, he sows the seeds first on fertile land, then on medium-fertile land, and finally on barren land. The seeds are the same, and they are sown with the same effort and dedication. But the harvest is not the same.
                   <b>...</b>
                   <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#model" id="btn6" onclick="showmsg(6)">
                     Read More
@@ -233,16 +234,16 @@
               <div class="card-body">
                 <h5 class="card-title">
                   <q>
-                    <p>[सोने के समान चित्त के पांच मल]</p>
+                    <p>[Five impurities of the mind like gold]</p>
                   </q>
                 </h5>
                 <p class="card-text fw-bold">
-                  भिक्षुओ ! सोने के पांच मल होते हैं, जिनसे मैला हो सोना न मृदु होता है, न सुन्दर होता है, न चमक वाला होता है, और न व्यवहार के योग्य होता है। <br>
+                  Monks! Gold has five impurities, and when it becomes impure, it becomes neither soft, nor beautiful, nor lustrous, nor fit for use. <br>
 
-                  कौन से पांच ?<br>
+                  Which five?<br>
 
-                  भिक्षुओ ! काला लोहा (अयसक) सोना का मल होता है, जिनसे मैला हो सोना न मृदु होता है, न सुन्दर होता है, न चमक वाला होता है और न व्यवहार के योग्य होता है।<br>
-                  लोहा सोना का मल होता है, जिनसे मैला हो सोना न मृदु होता है, न सुन्दर होता है, न चमक वाला होता है और न व्यवहार के योग्य होता है।
+                  Monks! Black iron (ayaka) is the impurity of gold; when it is polluted, gold becomes neither soft, nor beautiful, nor lustrous, nor fit for use.<br>
+                  Iron is the impurity of gold; when it is polluted, gold becomes neither soft, nor beautiful, nor lustrous, nor fit for use.
                   <b>...</b>
                   <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#model" id="btn7" onclick="showmsg(7)">
                     Read More
@@ -259,12 +260,12 @@
               <div class="card-body">
                 <h5 class="card-title">
                   <q>
-                    <p>[अष्टकलाप] </p>
+                    <p>[Octagon] </p>
                   </q>
                 </h5>
                 <p class="card-text fw-bold">
-                  2568 वर्ष पूर्व वैशाख पूर्णिमा की रात्रि को सिद्धार्थ गौतम को सम्बोधि प्राप्त हुई । सर्वज्ञता प्राप्त हुई। प्रकृति के रहस्यों को जान लिया। <br><br>
-                  सर्वज्ञता का साक्षात्कार पाने पर भगवान बुद्ध ने प्रकृति की वास्तवता का परीक्षण किया और उन्हें स्पष्ट दीखने लगा कि, उनका यह ठोस प्रतीत होनेवाला शरीर वस्तुत: असंख्य -असंख्य परमाणुओं का, कलापों का पुंज मात्र हैं । ये कलाप परमाणुओं से भी नन्हे हैं और इनके आगे टुकडे नहीं हो सकते ।
+                  2568 years ago, on the night of the full moon of Vaishakh, Siddhartha Gautama attained enlightenment. He attained omniscience. He learned the secrets of nature. <br><br>
+                  Upon attaining this omniscience, Lord Buddha examined the reality of nature and it became clear to him that his seemingly solid body was actually a mass of countless atoms, called Kalapas. These Kalapas were even smaller than atoms and could not be further divided.
                   <b>...</b>
                   <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#model" id="btn8" onclick="showmsg(8)">
                     Read More
@@ -282,13 +283,13 @@
               <div class="card-body">
                 <h5 class="card-title">
                   <q>
-                    <p>[परियत्ति, पटिपत्ति, पटिवेधन]</p>
+                    <p>[Pariyatti, Patipatti, Pativedhan]</p>
                   </q>
                 </h5>
                 <p class="card-text fw-bold">
-                  धम्म (शुद्ध धर्म) के दो प्रमुख पक्ष हैं- पहला सैद्धांतिक पक्ष यानी मूल पाठ जिसे परियत्ति कहते हैं और दूसरा व्यावहारिक यानी प्रायोगिक पक्ष जिसे पटिपत्ति कहते हैं।
+                  Dhamma (pure religion) has two main aspects – the first is the theoretical aspect i.e. the original text which is called Pariyatti and the second is the practical aspect i.e. the experimental aspect which is called Patipatti.
                   <br>
-                  बुद्ध-वचनों का दैनिक जीवन में अभ्यास ही पटिपत्ति है। यही धर्म का वास्तविक प्रचार वाहन है। धम्म की वास्तविक लोकप्रियता राजकीय संरक्षण या लोगों द्वारा सैद्धांतिक पक्ष की स्वीकृति मात्र से नहीं थी, बल्कि इसलिए थी कि भगवान बुद्ध ने मन को शुद्ध करने की विद्या- विपस्सना साधना के अभ्यास की विधा स्पष्ट रूप से सिखायी।
+                  The practice of the Buddha's teachings in daily life is called Patipatti. This is the true propagation vehicle of the Dharma. The Dhamma's true popularity was not due to royal patronage or mere acceptance of the theoretical aspects by the people, but because the Buddha clearly taught the method of practicing Vipassana meditation—the technique of purifying the mind.
                   <b>...</b>
                   <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#model" id="btn9" onclick="showmsg(9)">
                     Read More
@@ -305,439 +306,451 @@
     </div>
 
     <div id="msg1" style="display: none;">
-      बुद्धत्व प्राप्ति के बाद एक बार भगवान बुद्ध राजगृह में अपने विशाल संघ के साथ विहार कर रहे थे। तब  महाराज शुद्धोदन ने उन्हें कपिलवस्तु आमंत्रित करने के लिए एक दूत भेजा। राजगृह पहुँच कर वो दूत भगवान के धम्म प्रभाव में प्रव्रजित होकर संघ में सम्मिलित हो गए। बहुत दिनों तक कोई समाचार नहीं आया, तो महाराज ने दूसरा दूतमण्डल भेजा। वो भी प्रव्रजित होकर भगवान के पावन संघ में शामिल हो गए। इस प्रकार कई दूत मण्डलों को निमंत्रण के लिए भेजने के विफल प्रयासों के बाद महाराज शुद्धोदन ने अपने सबसे विश्वसनीय आमात्य एवं सिद्धार्थ के बालसखा कालु उदायी को भेजा। कालु उदायी ने कहा- महाराज, एक शर्त पर जाऊंगा, कि मुझे भी प्रव्रज्या की अनुमति मिले...
+      Once, after attaining enlightenment, Lord Buddha was residing in Rajgriha with his large Sangha. Then King Shuddhodhan sent a messenger to invite him to Kapilvastu. Upon reaching Rajgriha, the messenger took sanyasa under the influence of the Lord's Dhamma and joined the Sangha. When no news came for a long time, the King sent another delegation. They too took sanyasa and joined the Lord's holy Sangha. After such failed attempts to send several delegations for invitation, King Shuddhodhan sent his most trusted minister and Siddhartha's childhood friend Kalu Udayi. Kalu Udayi said - Maharaj, I will go on one condition, that I too get permission for sanyasa...
       <br><br>
-      पुत्र वियोग में व्याकुल महाराज ने कहा- प्रिय कालु उदायी, तुम्हारी सारी शर्तें मुझे स्वीकार हैं, बस मेरे बेटे को एक बार कपिलवस्तु ले आओ ।
+      The king, distraught at the separation from his son, said – Dear Kalu Udayi, I accept all your conditions, just bring my son to Kapilvastu once.
       <br><br>
-      कालु उदायी भी गए। पूर्व संकल्प के अनुसार वह भी प्रव्रज्या लेकर भगवान के संघ का अंग बन गए। फिर एक दिन अनुकूल अवसर देख कर वह भगवान के सम्मुख मनोरम मौसम का आख्यान करने लगे, यथा- भगवान, पेड़ों पर नयी पत्तियाँ आ गयी हैं, फूल खिल उठे हैं, अब न अधिक गर्मी है न अधिक ठण्ड है, वायु मलय हो गयी है, पक्षी कलरव कर रहे हैं, रास्ते भी साफ हो गए है, न अधिक सूखा है और न ही कीचड़ ।
+      Kalu Udayi also went. As per his earlier resolution, he also took the vow of renunciation and became a part of the Lord's group. Then one day, seeing a favourable opportunity, he started narrating to the Lord about the beautiful weather, like - Lord, new leaves have appeared on the trees, flowers have bloomed, now it is neither too hot nor too cold, the air has become fresh, birds are chirping, the paths have also become clean, it is neither too dry nor too muddy.
       <br><br>
-      यह सुन कर भगवान ने मुस्करा कर पूछा- कालु उदायी, किधर यात्रा करने की भूमिका बन रही है? भगवान को मनोनुकूल देख कर कालु उदायी ने भावुक कंठ से कहा- भगवान, आपके वृद्ध पिता आपको याद कर रहे हैं । इतना संकेत पर्याप्त था। भगवान बुद्ध ने भिक्खु संघ को कपिलवस्तु की ओर प्रस्थान करने का निर्देश दिया ।
+      Hearing this, the Buddha smiled and asked, "Kalu Udayi, where are you planning to travel?" Seeing the Buddha's presence in his heart, Kalu Udayi said with a heartfelt voice, "Lord, your elderly father is remembering you." This was enough of a hint. The Buddha instructed the monk community to depart for Kapilavastu.
       <br><br>
-      भगवान पधार रहे हैं, यह खबर पूरे कपिलवस्तु में फैल गयी और हर कोई अपने-अपने तरीके से उनके स्वागत की तैयारी करने लगा, चारों ओर उत्सव नजर आने लगा। अन्ततः फाल्गुन की पूर्णिमा को भगवान कपिलवस्तु पधारे, न्यग्रोधाराम विहार में संघ के साथ प्रवास किया।
+      The news that the Lord was arriving spread throughout Kapilvastu, and everyone began preparing to welcome him in their own way, with celebrations everywhere. Finally, on the full moon day of Phalguna, the Lord arrived in Kapilvastu and stayed with the Sangha at Nyagrodharama Vihara.
       <br><br>
-      महाराज शुद्धोदन को प्रतिक्षा थी कि भगवान सीधे राजमहल आएंगे, लेकिन अगली सुबह कपिलवस्तु की विथिकाओं में अपने संघ के साथ भगवान को भिक्षाटन करते देख कर वह बड़े व्याकुल हो गए। वह महल की अटारी से उतर कर भागते हुए भगवान के सम्मुख आ गए और कहा- बेटा सिद्धार्थ! यह तुम क्या कर रहे हो?
+      Maharaja Shuddhodhan was expecting the Lord to come directly to the palace. However, the next morning, he was deeply disturbed to see the Lord begging with his group in the groves of Kapilavastu. He ran down from the palace terrace and confronted the Lord, asking, "Son Siddhartha! What are you doing?"
       <br><br>
-      महाराज शुद्धोदन अभी भी भगवान बुद्ध को 'बेटा सिद्धार्थ' ही समझ रहे थे। उन्होंने कहा- बेटा, हमारे वंश में आज तक किसी ने भिक्षा नहीं मांगी, यह हमारी कुल परम्परा नहीं है।
+      Maharaja Shuddhodhan still considered Lord Buddha to be his son, Siddhartha. He said, "Son, no one in our lineage has ever begged for alms; it is not our family tradition."
       <br><br>
-      ‘लेकिन राजन!' भगवान बुद्ध ने उत्तर दिया, 'हमारे वंश में भिक्षा ही वृत्ति है, यह हमारी कुल परम्परा है।'
+      "But, King," replied the Buddha, "in our lineage, begging is the profession; it is our family tradition."
       <br><br>
-      महाराज ने कहा- क्या तुम्हारा और मेरा वंश अलग-अलग है, क्या हमारी-तुम्हारी कुल परम्परा भिन्न है?
+      The king said – Are your lineages and mine different, are our family traditions different?
       <br><br>
-      भगवान ने कहा- हाँ राजन, आपका राजवंश है, हमारा बुद्धवंश है, आपकी राज परम्परा है, हमारी बुद्धों की परम्परा है, हमसे पूर्व के बुद्धों ने भी भिक्षावृत्ति पर ही जीवनयापन किया है, यही बुद्धों की परम्परा है। तब महाराज शुद्धोदन हाथ जोड़ कर प्रार्थना करते हैं- अपने संघ के साथ कृपया कल के भोजनदान का पुण्यलाभ का अवसर मुझे दीजिए।
+      The Lord said, "Yes, King, this is your royal dynasty, this is our Buddha dynasty, this is your royal tradition, this is our Buddha tradition. The Buddhas before us also lived on alms; this is the tradition of the Buddhas." Then King Shuddhodhan folded his hands and prayed, "Please allow me, along with your Sangha, the opportunity to earn the merit of tomorrow's food donation."
       <br><br>
-      भगवान मौन रह कर महाराज के भोजनदान का निमंत्रण स्वीकार करते हैं। यह पहला अवसर नहीं है कि जब भगवान बुद्ध पूर्व के बुद्धों का स्मरण करते हैं, उनका सन्दर्भ देते हैं, बुद्धों की परम्परा के उदाहरण देते हैं, बल्कि धम्म साहित्य में, त्रिपिटक में, अनेक अवसरों पर भगवान बुद्ध पूर्व के बुद्धों का न केवल स्मरण करते हैं, वरन उनकी वन्दना भी करते हैं, उनके नाम-धाम-देश-काल इत्यादि का भी आख्यान करते हैं।
+      The Lord silently accepts the Maharaja's invitation to offer food. This is not the first time that the Buddha has remembered previous Buddhas, referred to them, and cited examples from the lineage of Buddhas. In fact, on numerous occasions in the Dhamma literature, the Tripitaka, the Buddha not only remembers previous Buddhas but also pays homage to them, recounting their names, places, times, and so on.
       <br><br>
 
-      <p> ये च बुद्धा अतीता च ये च बुद्धा अनागता।</p>
-      <p> पच्चुपन्ना च ये बुद्धा अहं वन्दामि सब्बदा।। </p>
+      <p> Ye Cha Buddha Atita Cha Ye Cha Buddha Anagata.</p>
+      <p> Pachchupanna cha ye Buddha aham vandami sabbada. </p>
 
 
-      - 'ये च बुद्धा अतीता च' अर्थात अतीत में जितने बुद्ध हो गए हैं, 'ये च बुद्धा अनागता' अर्थात जितने अनागत अर्थात भविष्य में बुद्ध होंगे, 'पच्चुपन्ना च ये बुद्धा' अर्थात वर्तमान में जो बुद्ध हैं। वर्तमान से तात्पर्य वर्तमान कल्प से भी है, जैसे वर्तमान भद्रकल्प है, जिसमें गौतम बुद्ध हैं, हम सब लोग अभी इसी कल्प में विद्यमान हैं। 'अहं वन्दामि सब्बदा' अर्थात हम उन सबकी वन्दना करते हैं।
+      - 'Ye Cha Buddha Atita Cha' means as many Buddhas have become in the past, 'Ye Cha Buddha Anagata' means as many Anagatas as there will be Buddhas in the future, 'Paccupanna Cha Ye Buddha' means the Buddhas who are in the present. Present also means the present Kalpa, like the present is Bhadrakalpa, in which Gautam Buddha is, we all are present in this Kalpa. 'Aham Vandami Sabbada' means we worship them all.
       <br><br>
-      श्रमण परम्परा में बुद्ध की नहीं, बल्कि बुद्धों की पूजा, उनकी वन्दना, उनका स्मरण होता है, बुद्ध जो अतीत में हो गए, जो वर्तमान में हैं और जो भविष्य में होंगे, उन सब को नमन ।
+      In the Shramana tradition, not Buddha himself, but the Buddhas are worshipped, revered, remembered; salutations are paid to all the Buddhas who existed in the past, who exist in the present and who will exist in the future.
       <br><br>
-      सुत्त पिटक के खुद्दक निकाय में एक सम्पूर्ण ग्रंथ है- 'बुद्ध वंश' - जिसमें पूर्व के समस्त बुद्धों का वर्णन है, स्वयं भगवान बुद्ध के श्रीमुख से। भगवान बुद्ध महाराज शुद्धोदन के राजवंश की तुलना में अपने जिस बुद्ध वंश का सन्दर्भ देते हैं, इस ग्रंथ 'बुद्ध वंश' में भगवान बुद्ध अपने सम्पूर्ण वंश का सविस्तार वर्णन करते हैं, उनके नाम-धाम-देश-काल का स्मरण करते हैं, जैसे कोई अपने पुरखों का स्मरण करता है। वे पूर्व के बुद्धों की परम्परा स्मरण भी करते हैं और अनुसरण भी करते हैं। समस्त बुद्धों की कुछ समान चर्या होती है, जैसे सभी बुद्ध भिक्षा चर्या पर आश्रित रहते हैं, हर कल्प में जो बुद्ध होते हैं वे महाभिनिष्क्रमण करते हैं, कोई हाथी पर सवार होकर, कोई घोड़े पर, कोई पालकी, कोई रथ पर, जैसे दीपंकर बुद्ध, सुमन बुद्ध, सुमेध बुद्ध, पुष्प बुद्ध, सिखी बुद्ध एवं कोणागमन बुद्ध ने हाथी पर आरूढ़ होकर महाभिनिष्क्रमण किया। कौण्डिन्य बुद्ध, रेवत बुद्ध, पियदस्सी बुद्ध, विपस्सी बुद्ध एवं ककुछन्द बुद्ध ने रथ पर आरूढ़ होकर महाभिनिष्क्रमण किया; मंगल बुद्ध, सुजात बुद्ध, अत्थदस्सी बुद्ध, तिस्स बुद्ध एवं वर्तमान गौतम बुद्ध ने घोड़े पर सवार होकर महाभिनिष्क्रमण गृहत्याग किया तथा अनोमदस्सी बुद्ध, सिद्धार्थ बुद्ध, वेस्सभू बुद्ध ने शिविका अर्थात पालकी में बैठ कर महाभिनिष्क्रमण किया और नारद बुद्ध ने पैदल चल कर ही गृहत्याग कर दिया।
+      In the Khuddaka Nikaya of the Sutta Pitaka, there is a complete text, the "Buddha Lineage," which describes all the previous Buddhas, from the very mouth of Lord Buddha himself. In this text, the Buddha Lineage, which he refers to in comparison to the dynasty of Maharaja Shuddhodhan, Lord Buddha describes his entire lineage in detail, recalling their names, places, places, and times, just as one remembers one's ancestors. He also remembers and follows the traditions of previous Buddhas. All Buddhas have similar practices, such as all Buddhas rely on almsgiving. The Buddhas of every kalpa perform the Mahabhinishkramana (renunciation) on elephants, horses, palanquins, and chariots. For example, Dipankara Buddha, Suman Buddha, Sumedha Buddha, Pushpa Buddha, Sikhi Buddha, and Konagamana Buddha performed the Mahabhinishkramana on elephants. Kaundinya Buddha, Revatha Buddha, Piyadassi Buddha, Vipassi Buddha and Kakuchanda Buddha performed Mahabhinishkramana while riding on a chariot; Mangala Buddha, Sujata Buddha, Atthadassi Buddha, Tissa Buddha and the present Gautama Buddha performed Mahabhinishkramana while riding on a horse; Anomadassi Buddha, Siddhartha Buddha, Vessabhu Buddha performed Mahabhinishkramana while sitting in a palanquin; and Narada Buddha renounced his home while walking.
       <br><br>
-      इसी प्रकार हर कल्प के बुद्ध किसी एक वृक्ष का आश्रय लेकर साधना करते हैं, उसी के नीचे बुद्धत्व लाभ करते हैं, उस कल्प में वह आश्रयी वृक्ष ही बोधिवृक्ष कहलाता है। जैसे अनोमदस्सी बुद्ध को अर्जुन के पेड़ के नीचे बुद्धत्व का लाभ हुआ, तो उनके कल्प में अर्जुन का पेड़ बोधिवृक्ष के रूप में पूजित हुआ, सुमेध बुद्ध ने कदम्ब के पेड़ का आश्रय लेकर साधना की, उसी की छाँव में बुद्धत्व का लाभ मिला, इसलिए उनके कल्प में कदम्ब का पेड़ बोधिवृक्ष कहलाया, विपस्सी बुद्ध ने पाटल वृक्ष अर्थात गुलाब के पास साधना की, उनके काल में गुलाब  बोधिवृक्ष हुआ, कोणागमन बुद्ध को उदुम्बर अर्थात गूलर के पेड़ के नीचे सम्बोधि लाभ हुआ, उनके काल में गूलर का पेड़ बोधिवृक्ष के रूप पूजनीय हुआ, वर्तमान बुद्ध का वृक्षाश्रय पीपल का पेड़ है, इसलिए अब के कल्प में,  जिसमें हम लोग है, पीपल का पेड़ बोधिवृक्ष है, काश्यप बुद्ध के कल्प में वट वृक्ष बोधिवृक्ष था, इत्यादि।
+      Similarly, the Buddhas of every kalpa meditate under a tree and attain enlightenment under it. In that kalpa, the tree under which they take shelter is called the Bodhi tree. For example, Anomadassi Buddha attained enlightenment under the Arjuna tree, so in his kalpa, the Arjuna tree was worshipped as the Bodhi tree. Sumedha Buddha meditated under the Kadamba tree and attained enlightenment under its shade. Therefore, in his kalpa, the Kadamba tree was called the Bodhi tree. Vipassi Buddha meditated near the Patal tree, i.e., the rose, in his time, became the Bodhi tree. Konagamana Buddha attained enlightenment under the Udumbara tree, i.e., the banyan tree, in his time, became revered as the Bodhi tree. The tree shelter of the present Buddha is the Peepal tree. Therefore, in the present kalpa, in which we are, the Peepal tree is the Bodhi tree. In Kashyap Buddha's kalpa, the Banyan tree was the Bodhi tree, and so on.
       <br><br>
-      हर कल्प के बुद्ध धम्मचक्कप्पवत्तन करते हैं। भिन्नताएं एवं समानताएं होते हुए भी बुद्धों का प्रताप समान होता है, उनमें न्यूनता-अधिकता नहीं मानी जाती।
+      The Buddhas of every kalpa practice the Dhammacakkappa. Despite their differences and similarities, the Buddhas' brilliance is the same; there is no difference or difference between them.
       <br><br>
-      पूर्वजों का स्मरण करने पर उनसे प्रेरणा मिलती है, उत्साह मिलता है, आत्मविश्वास दृढ़ होता है, इसलिए हर कल्प के बुद्ध न केवल पूर्व के बुद्धों का स्मरण करते हैं वरन भविष्य के भावी बुद्ध की घोषणा भी करते हैं। दीपंकर बुद्ध सहित पूर्व के चौबीस बुद्धों ने वर्तमान गौतम बुद्ध के भद्रकल्प, वर्तमान युग में, होने की घोषणा की थी और भगवान गौतम बुद्ध ने भी इसी परम्परा का निर्वहन करते हुए आगामी मैत्रेय बुद्ध की घोषणा की है:
+      Remembering our ancestors inspires, encourages, and strengthens our self-confidence. Therefore, the Buddhas of each kalpa not only remember the previous Buddhas but also announce the future Buddhas of the future. Twenty-four previous Buddhas, including Dipankara Buddha, announced the arrival of the current Gautama Buddha in the Bhadrakalpa, the current era. Following this tradition, Lord Gautama Buddha has announced the arrival of the future Maitreya Buddha:
       <br><br>
-      <div>“अहमेतरहि सम्बुद्धो, मेत्तेय्यो चा पि हेस्सति”</div>
+      <div>“Ahmetarahi Sambuddho, Metteyyo Cha Pi Hessati”</div>
 
-      - अर्थात अभी मैं सम्बुद्ध हूँ और मैत्रेय बुद्ध आगे होंगे।<br>
+      - That means right now I am enlightened and Maitreya Buddha will be there next.<br>
 
-      बुद्ध वाणी मे वर्तमान गौतम बुद्ध सहित अट्ठाईस बुद्धों का उल्लेख है:<br>
+      The Buddha's words mention twenty-eight Buddhas, including the present Gautama Buddha:<br>
 
-      1.तण्हंकर बुद्ध,
-      2. मेधंकर बुद्ध,
-      3. सरनंकर बुद्ध,
-      4. दीपंकर बुद्ध,
-      5. कौण्डिन्य बुद्ध,
-      6. मंगल बुद्ध,
-      7. सुमन बुद्ध,
-      8. रेवत बुद्ध,
-      9. सोभित बुद्ध,
-      10. अनोमदस्सी बुद्ध,
-      11. पद्म बुद्ध,
-      12. नारद बुद्ध,
-      13. पद्मोत्तर बुद्ध,
-      14. सुमेध बुद्ध,
-      15. सुजात बुद्ध,
-      16. पियदस्सी बुद्ध,
-      17. अत्थदस्सी बुद्ध,
-      18. धम्मदस्सी बुद्ध,
-      19. सिद्धार्थ बुद्ध,
-      20. तिस्स बुद्ध,
-      21. पुष्प बुद्ध,
-      22. विपस्सी बुद्ध,
-      23. सिखी बुद्ध,
-      24. वेस्सभू बुद्ध,
-      25. ककुछन्द बुद्ध,
-      26. कोणागमन बुद्ध,
-      27. कस्सप बुद्ध,
-      28. गौतम बुद्ध ।
+      1. Tanhankar Buddha,
+      2. Medhankar Buddha,
+      3. Saranankar Buddha,
+      4. Dipankar Buddha,
+      5. Kaundinya Buddha,
+      6. Mangal Buddha,
+      7. Suman Buddha,
+      8. Revat Buddha,
+      9. Sobhit Buddha,
+      10. Anomadassi Buddha,
+      11. Padma Buddha,
+      12. Narad Buddha,
+      13. Padmottara Buddha,
+      14. Sumedha Buddha,
+      15. Sujat Buddha,
+      16. Piyadassi Buddha,
+      17. Atthadasi Buddha,
+      18. Dhammadassi Buddha,
+      19. Siddhartha Buddha,
+      20. Tissa Buddha,
+      21. Flower Buddha,
+      22. Vipassi Buddha,
+      23. Sikhi Buddha,
+      24. Vessabhu Buddha,
+      25. Kakuchhand Buddha,
+      26. Konagamana Buddha,
+      27. Kassapa Buddha,
+      28. Gautama Buddha.
       <br><br>
-      भगवान गौतम बुद्ध के जन्म के समय असित नाम के एक ऋषि हिमालय से उतर कर आए थे, राजा शुद्धोदन के राजमहल, नवजात शिशु का दर्शन करने। जब उन्होंने बालक सिद्धार्थ को गोदी में लिया, तो उसके शरीर के बत्तीस लक्षणों को देख कर वे प्रसन्न होकर मुस्कराने लगे कि यह बालक पूर्ण आयु पाने पर बुद्धत्व लाभ करेगा, बुद्ध होगा। लेकिन अगले ही पल उनकी आँखों में आंसू छलक आए, वह रोने लगे। हैरान राजा ने पूछा- ऋषिवर, पहले आप मुस्कराए और अब रो रहे हैं? कोई बात अनिष्टकारक है क्या?
+      At the time of Lord Gautam Buddha's birth, a sage named Asit came down from the Himalayas to King Shuddhodhan's palace to see the newborn baby. When he took the child Siddhartha in his lap, he smiled with joy after seeing the thirty-two characteristics of his body, thinking that this child will attain enlightenment when he reaches full age, he will become a Buddha. But the very next moment, tears welled up in his eyes and he started crying. The surprised king asked - Sage, first you smiled and now you are crying? Is something inauspicious happening?
       <br><br>
-      ऋषि असित ने कहा कि इस बालक के शरीर के लक्षण बता रहे हैं कि बड़ा होकर यह सम्यक सम्बुद्ध होगा। इस बात से प्रसन्न होकर मैं मुस्कराया, लेकिन रो रहा हूँ यह सोचकर कि जब यह सम्यक सम्बुद्ध होगा, तब तक मैं जीवित नहीं रहूँगा, उनके चरणों में बैठ कर मैं धम्म देशना नहीं सुन सकूँगा। यह सोचकर मन दुःखी हुआ। इसीलिए रो रहा हूँ।
+      Sage Asita said, "This boy's physical features indicate that he will become a fully enlightened being when he grows up." I smiled, delighted by this news, but I am crying, thinking that by the time he becomes a fully enlightened being, I will no longer be alive. I will not be able to sit at his feet and listen to the Dhamma. This thought saddens me. That is why I am crying."
       <br><br>
-      बुद्धों की शरण में बैठ कर धम्म देशना सुनने, उनकी पूजा-वन्दना करने, उनका सेवा-सत्कार करने, उनको भोजनदान-चीवरदान देने की अभीप्सा बड़े-बड़े ऋषि-मुनियों में भी होती है। वे भी प्रत्यक्ष बुद्ध को शरणगमन करने की कामना करते हैं, तो फिर आमजन का तो कहना ही क्या!
+      Even great sages and saints aspire to sit under the protection of Buddhas, listen to their teachings, worship them, serve them, and offer them food and robes. They too aspire to seek refuge in the living Buddha, so what about ordinary people?
       <br><br>
-      इसिलिए बुद्धों की परम्परा रही है कि वे पूर्व के बुद्धों का स्मरण-गुणगान-कीर्तिनाद करते हैं और भावी बुद्ध की घोषणा भी करते हैं, यह आश्वासन भी देते हैं कि जो रोग-शोक-आयुक्षय के कारण अभी बुद्ध दर्शन से वंचित रह गए हैं, वे भावी बुद्ध के समय उनके दर्शन का पुण्य लाभ पा सकते हैं, उनसे प्रत्यक्ष धम्मदेशना सुन सकते हैं, उनको भोजन-चीवर-औषधि दान आदि करके पुण्य लाभ कर सकते हैं, जो अभी चूक गए हैं, वे भी अपनी साधना में लगे रहें, पारमिताओं को पुष्ट करते हुए, इतना पुण्य लाभ करें कि भावी बुद्ध के समय सान्निध्य लाभ मिले। बुद्धों के वचनों में आशावाद है। आशावाद से ही जीवन चल रहा है, दुनिया चल रही है। बुद्धों का आश्वासन झूठा नहीं होता- 'धुवं बुद्धो भविस्सति' अर्थात यह ध्रुव सत्य है कि भविष्य में भी बुद्ध होंगे।
+      That is why it has been the tradition of the Buddhas to remember, praise, and glorify the previous Buddhas, and also to proclaim the future Buddha. They also assure that those who have been deprived of the Buddha's darshan due to illness, grief, or shortening of life can attain the merit of seeing him at the time of the future Buddha, listen to his teachings in person, and earn merit by donating food, robes, and medicine to him. Those who have missed it now should also continue their spiritual practice, strengthen the Paramitas, and accumulate enough merit to gain proximity to the future Buddha. There is optimism in the words of the Buddhas. Life and the world are sustained by optimism. The assurances of the Buddhas are never false - "Dhuvam Buddha Bhavissati," meaning it is an absolute truth that there will be a Buddha in the future.
       <br><br>
-      भगवान गौतम बुद्ध के भी ध्रुव वचन है 'भविष्य में मैत्रेय बुद्ध होंगे।' दीघनिकाय के चकवत्ति सुत्त में मैत्रेय बुद्ध का जन्म स्थान तक का भी उल्लेख है। इस सुत्त का संगायन भगवान ने मगध देश में बिहार करते समय भिक्खुओं के समक्ष किया था। इस सुत्त में उल्लेख है कि वर्तमान का वाराणसी नगर ही कालान्तर में केतुमति नगर के नाम से जाना जाएगा। इसी नगर में- मनुस्सेसु मेत्तेयो नाम भगवा- मनुष्यों में मैत्रेय नाम के भगवान बुद्ध होंगे, वे सम्यक सम्बुद्ध होंगे-
+      Lord Gautama Buddha also stated, "In the future, there will be Maitreya Buddha." The Chakravatti Sutta of the Digha Nikaya even mentions the birthplace of Maitreya Buddha. The Buddha recited this Sutta to monks while wandering in Magadha. This Sutta mentions that the present-day city of Varanasi will later be known as Ketumati. In this very city—Manussesu metteyo naam bhagwa—there will be a Lord Buddha named Maitreya among humans; he will be the Samyak Sambuddha.
       <br><br>
-      "मनुस्सेसु मेत्तेयो नाम भगवा लोके उप्पज्जिस्सति अरहं सम्मासम्बुद्धो विज्जाचरणसम्पन्नो सुगतो लोकविदु अनुत्तरो पुरिसदम्मसारथि सत्था देव मनुस्सानं बुद्धो भगवा, सेय्यथापाहमेतरहि लोके उप्पन्नो अरहं सम्मासम्बुद्धो विज्जाचरणसम्पन्नो सुगतो लोकविदु अनुत्तरो पुरिसदम्मसारथि सत्था देवमनुस्सानं बुद्धो भगवा। सो इमं लोकं सदेवकं समारकं सब्रह्मकं सस्समणब्राह्मणिं पजं सदेवमनुस्सं सयं अभिञ्ञा सच्छिकत्वा पवेदेस्सति, सेय्यथापाहमेतरहि इमं लोकं सदेवकं समारकं सब्रह्मकं सस्समणब्राह्मणिं पजं सदेवमनुस्सं सयं अभिञ्ञा सच्छिकत्वा पवेदेमि। सो धम्मं देसेस्सति आदिकल्याणं मञ्झेकल्याणं परियोसानकल्याणं सात्थं सब्यञ्जनं, केवलपरिपुण्णं परिसुद्धं ब्रह्मचरियं पकासेति, सेय्यथापाहमेतरहि धम्मं देसेमि आदिकल्याणं मज्झेकल्याणं परियोसानकल्याणं सात्थं सब्यञ्जनं, केवलपरिपुण्णं ब्रह्मचरियं पकासेति; सेय्यथापाहमेतरहि धम्मं देसेमि आदिकल्याणं मज्झेकल्याणं परियोसानकल्याणं सात्थं सब्यञ्जनं केवलपरिपुण्णं परिसुद्धं ब्रह्मचरियं पकासेति। सो अनेकसहस्सं भिक्खुसंघ परिहरिस्सति, सेय्यथापाहमेतरहि अनेकसतं भिक्खुसंघ परिहरामि।”
+      “Manuṭṭesu metteyo nāma saffron loke uppajjissati araham sammasambuddho vijjacharanasampanno sugato lokavidu anuttaro purisadammasarathi sattha deva manussanāṁ buddho saffron, seyyathapahametarahi loke uppanno araham sammasambuddho vijjacharanasampanno sugato lokavidu anuttaro purisadammasarathi sattha deva manussaṇam Buddha saffron. Desesasati Adikalyanam majjhekalyanam pariyosankalyanam sattham sabyanjanam, kevalparipunnam parisuddham brahmachariyam pakaseti, seyyathapahametrahi dhammam desemi adikalyanam majjhekalyanam pariyosankalyanam sattham sabyanjanam, kevalparipunnam brahmacariyam pakaseti; Seyyathapahmetarahi dhammam desemi adikalyanam majjhekalyanam paryosankalyanam sattham sabyanjanam kevalparipunnam parisuddham brahmachariyam pakaseti. So aneksahassam bhikkhusangha pariharisati, seyyathapahametarahi aneksatnam bhikkhusangha pariharaami.”
       <br><br>
-      - लोक में मनुष्यों में मैत्रेय नाम के भगवान होंगे, वे अरहत, सम्यक सम्बुद्ध होंगे, वे विद्याचरण सम्पन्न, सुगत, लोकविदु, अनुत्तर होंगे, बिगड़े हुए घोड़ों को साधने वाले कुशल सारथी की तरह वे देवों और मनुष्यों को साधने वाले भगवान बुद्ध होंगे, जैसे अभी मैं लोक में उत्पन्न हुआ हूँ, अरहत, सम्यक सम्बुद्ध हूँ, विद्याचरण में सम्पन्न, सुगत्, लोकविदु, अनुत्तर, देवों-मनुष्यों को साधने वाला भगवान हूँ, ऐसे ही वे भी इस लोक में मार, ब्रह्मा, श्रमण, ब्राह्मण, समस्त मनुष्यों को अभिज्ञान कराएंगे, देशना देंगे, जैसे अभी मैं इस लोक में मार, ब्रह्मा, श्रमण, ब्राह्मण, समस्त मनुष्यों को अभिज्ञान कराता हूँ, उपदेश देता हूँ, ऐसे ही वे भी जो धम्म देशना देंगे, वह भी आदि में कल्याणकारी होगी, मध्य में कल्याणकारी होगी, अपने समस्त व्यंजनों सहित अन्त तक कल्याणकारी होगी, जिससे परिपूर्ण कैवल्य सम्बोधि एवं परिशुद्ध ब्रह्मचर्य प्रकाशित होगा, जैसे अभी मैं धम्म उपदेशता हूँ, जो आदि कल्याणकारी है, मध्य कल्याणकारी है, समस्त व्यंजनों सहित अन्त तक कल्याणकारी है, कैवल्य ज्ञान, सम्बोधि और परिशुद्ध ब्रह्मचर्य को प्रकाशित करने वाला है। वह अनेक सहस्र भिक्खु संघ के साथ विहार करेंगे, जैसे अभी मैं सैकड़ों भिक्खुओं के संघ के साथ विहार करता हूँ।
+      - In this world, among men, there will be a Lord named Maitreya. He will be an Arhat, a Samyak Sambuddha, accomplished in the path of knowledge, a Sugata, a Loka scholar, an Anuttara. Like a skilled charioteer who tames unruly horses, he will be the Lord Buddha who guides gods and men. Just as I, born in this world, am an Arhat, a Samyak Sambuddha, accomplished in the path of knowledge, a Sugata, a Loka scholar, an Anuttara, the Lord who guides gods and men. Similarly, he will enlighten and teach Mara, Brahma, Shramana, Brahmins, and all men in this world. Just as I now enlighten and teach Mara, Brahma, Shramana, Brahmins, and all men in this world. Similarly, the Dhamma he will teach will be beneficial in the beginning, beneficial in the middle, beneficial to the end with all its ingredients, which will bring about complete Kaivalya Sambodhi and pure Brahmacharya. Just as I am now teaching the Dhamma, which is beneficial in the beginning, beneficial in the middle. He is beneficial, beneficial to the very end, with all the subtleties, illuminating knowledge, enlightenment, and perfect celibacy. He will live with a community of thousands of monks, just as I now live with a community of hundreds of monks.
       <br><br>
-      इससे अधिक प्रामाणिक आश्वासन क्या हो सकता है! दुनिया के करोड़ों-करोड़ बौद्ध उपासक-उपासिकाएं, भिक्खु-भिक्खुनियाँ आज भी सिर्फ इस अभीप्सा में साधनारत हैं, पारमिताओं का अभ्यास पुष्ट कर रहे हैं, लोक उपकारी पुण्य कार्य कर रहे हैं कि वे भी इतना पुण्य अर्जित कर सकें कि जब कभी लोक में मैत्रेय बुद्ध का जन्म हो, तो वह उनके युग में जन्म लेकर, उनके सम्मुख धम्म देशना सुन सकें, उनके दर्शन कर सकें, उनकी पूजा-वन्दना कर सकें, उनको यथावश्यक, यथासामर्थ्य दान देने का सुअवसर पा सके, अन्ततः सम्बोधि लाभ कर सकें।
+      What assurance could be more authentic than this! Millions of Buddhist devotees, monks and nuns around the world are still engaged in this aspiration, strengthening their practice of the Paramitas, and performing virtuous deeds for the benefit of the people, so that they too can accumulate enough merit so that whenever Maitreya Buddha is born in this world, they can be born in his era, listen to his teachings, see him, worship him, have the opportunity to give him donations as needed and as per their capacity, and ultimately attain enlightenment.
       <br><br>
-      कहते हैं कि वर्तमान बुद्ध कभी भी गुरु रूप में नहीं रहना चाहते थे। उन्होंने प्राणिमात्र के प्रति मैत्री भाव से धम्म देशना देने का निर्णय लिया था, लेकिन प्राणिमात्र ने उन्हें मित्र नहीं गुरु मान लिया। इसलिए आगामी बुद्ध मित्र रूप में होंगे, इसलिए उनका नाम मैत्रेय बुद्ध होगा। वह मित्र रूप में धम्म देशना देंगे। उनका संघ मित्र संघ होगा, न केवल भिक्खु-भिक्खुनियों का वरन उपासक-उपासिकाओं का भी। दुनिया के करोड़ों-करोड़ श्रद्धालु उपसाक-उपासिकाएं, भिक्खु-भिक्खुनियाँ मैत्रेय बुद्ध की प्रतीक्षा में, उनके दर्शन की अभीप्सा में साधनारत हैं, पारमिताओं की साधना कर रहे हैं। मैत्री भी दस परिमिताओं में एक पारमिता है।
+      It is said that the present Buddha never wanted to live in the form of a guru. He had decided to preach the Dhamma with a friendly attitude towards all living beings, but all living beings accepted him as a guru, not a friend. Therefore, the next Buddha will be in the form of a friend; hence his name will be Maitreya Buddha. He will preach the Dhamma as a friend. His Sangha will be a friendly Sangha, not only of monks and nuns, but also of lay devotees and lay followers. Millions of devotees, lay followers, and lay monks and nuns around the world are awaiting Maitreya Buddha, yearning to see him, practicing the Paramitas. Friendship is also one of the ten Paramitas.
       <br><br>
-      आगामी बुद्ध के आगमन की सबसे बड़ी पूर्व तैयारी होगी कि इस धरती को हिंसामुक्त, आतंकमुक्त, अनाचारमुक्त, द्वेष और भेदभाव मुक्त कर मैत्रीपूर्ण बनाना, क्योंकि बुद्ध के वचन है- मैत्री सम्पूर्ण धम्म है!
+      The biggest preparation for the arrival of the next Buddha will be to make this earth free from violence, terror, incest, hatred and discrimination and make it friendly, because Buddha's words are - friendship is the complete Dhamma!
       <br><br>
-      नमो बुद्धाय 🙏🙏🙏<br>
-      <b>Ref:</b> बुद्ध वंश
+      Namo Buddhay 🙏🙏🙏<br>
+      <b>Ref:</b> Buddha lineage
     </div>
 
     <div id="msg2" style="display: none;">
-      महाराज मिलिन्द ने भन्ते नागसेेन से पुछा- "भगवान का विमुक्ति रत्न क्या है?"
+      Maharaja Milinda asked Bante Nagasen, "What is the Lord's jewel of liberation?"
 
-      “महाराज! विमुक्ति-रत्न अर्हत-पद को कहते हैं। अर्हत हो कर भिक्खु विमुक्ति-रत्न से शोभित हो जाता है।
+      "Maharaj! The jewel of liberation is the state of Arhat. After becoming an Arhat, a monk is adorned with the jewel of liberation.
 
-      "महाराज! जैसे कोई पुरुष मोती, मणि, सोने और मूंगे के आभूषणों से आभूषित हो। अगर, तगर, तालिसक, लाल चन्दन इत्यादि के लेप से अपने गात्र को सुगन्धित बना ले।
-      नाग, पुनाग, साल सलल, चम्पक, जूही, अतिमुक्तक, गुलाब, कमल, मालती, मल्लिका इत्यादि फूलों के हार से अपने को सजा ले। तो वह पुरुष दूसरे लोगों से कितना बढ़-चढ़ कर शोभा देगा, अच्छा लगेगा, चमकेगा और सुहावना लगेगा।
+      "Maharaj! Just as a man adorns himself with ornaments made of pearls, gems, gold, and coral. He perfumes his body with pastes of agar, tagar, talisak, red sandalwood, etc. He adorns himself with garlands of flowers like nag, punaga, sal salal, champak, juhi, atimuktaka, rose, lotus, malati, malika, etc. Then that man will look so much more beautiful, attractive, radiant, and charming than others.
 
-      महाराज! इसी तरह, अर्हत-पद पा कर क्षीणासव भिक्खु विमुक्ति-रत्न से सज दूसरे भिक्खुओं से बहुत बढ़-चढ़ कर शोभता है, चमकता है और सुहावना लगता है, वह क्यों?
+      Maharaj! Similarly, after attaining the status of Arhat, the Kshināsava Bhikkhu adorned with the jewel of liberation looks much more beautiful, shining, and beautiful than other bhikkhus. Why is that?
 
-      क्योंकि सभी आभूषणों में यही सर्वोच्च आभूषण है जो कि यह विमुक्ति-रत्न है। महाराज! इसी को भगवान का विमुक्ति-रत्न कहते हैं।"
-      "सिर में मणि को लगा लेने से घर के सभी लोग स्वामी ही की ओर देखने लगते हैं। विमुक्ति-रत्न सिर में लगा लेने से देवता लोग भी उसी की ओर देखने लगते हैं।"
+      Because the jewel of liberation is the supreme jewel of all ornaments. Your Majesty, this is called the jewel of liberation of the Lord.
 
-      नमो बुद्धाय🙏🙏🙏<br>
-      <b>Ref:</b> मिलिन्द प्रश्न
+      "By wearing the jewel on the head, everyone in the house starts looking at the master. By wearing the jewel of liberation on the head, even the gods start looking at him."
+
+      Namo Buddhay🙏🙏🙏<br>
+      <b>Ref:</b> Milind Question
     </div>
 
     <div id="msg3" style="display: none;">
-      गौतम बुद्ध न कपोलकल्पित है या न किसी धूर्त लोगों की कलम से निकले हुए है। भगवान  बुद्ध और उनके धम्म को संरक्षित रखने के लिए देवानांप्रिय प्रियदर्शी सम्राट अशोक ने जो कदम उठाए उनकी बदोलत आज भगवान बुद्ध और उनके धम्म को कोई कल्पित नहि कह सकता है। अपने विशाल साम्राज्य में अशोक ने 84000 स्तूप बनवाए और बुद्ध के धम्म स्कंंधों को शीलापट व शीला स्तंभ पर अभिलेख खुदवाए। अबतक मिले हुए पुरातत्व अवशेष के अनुसार, सम्राट अशोक  द्वारा शिलाओं, स्तंभों, गुफाओं  पर उत्कीर्ण  अभिलेखों की संख्या 42 तक पहुंच चुकी है। इनमें से भारत में 36, 2 नेपाल  में,  2 पाकिस्तान में और  2 अफगानिस्तान में पाए गए  है।वे अभिलेख आज भी बुद्ध और उनके धम्म की ऐतिहासिकता प्रमाणित करते है।
+      Gautam Buddha is neither a figment of imagination nor the work of cunning people. Thanks to the steps taken by the Devanampriyadarshi Emperor Ashoka to preserve the Buddha and his Dhamma, no one can call him a myth today. Ashoka built 84,000 stupas across his vast empire and engraved the Buddha's Dhamma Skandhas on stone slabs and stone pillars. According to archaeological remains discovered to date, the number of inscriptions engraved by Emperor Ashoka on stone slabs, pillars, and caves has reached 42. Of these, 36 have been found in India, two in Nepal, two in Pakistan, and two in Afghanistan. These inscriptions still attest to the historicity of the Buddha and his Dhamma.
+
       <br><br>
-      धम्म प्रचार व प्रसार के लिए शीला अभिलेखों खुदवा कर सम्राट अशोक रुके नहि। उन्होंने अपने साम्राज्य के भीतर ही नहि बल्कि विदेशों में धम्म प्रचारार्थ धम्म दूत भेजे।
+      Emperor Ashoka did not stop at engraving stone inscriptions to propagate and spread the Dhamma. He sent emissaries to propagate the Dhamma not only within his empire but also abroad.
       <br><br>
-      अशोक ने अपने शासनकाल में  पाटलिपुत्र में एक धम्म संगीति  भी बुलाई थी जो ऐतिहासिक है। भगवान बुद्ध के महापरिनिर्वाण के पश्चात यह तीसरी  संगीति थी। यह संगीति ईसा पूर्व 251में सम्पन्न  हुई। इसकी अध्यक्षता मोग्गलिपुत्त तिस्स ने की थी।  इस संगीति  के उपरान्त  विदेशों में धम्म प्रचारार्थ के लिए अनेक स्थविरों को भेजा गया जिसके फलस्वरूप ही एशियाई  देशों में बुद्ध धम्म पहुंता। परिणामस्वरूप आज भी उन देशों में धम्म में विश्वास रखने वाले बौद्धों की जन संख्या बडी तादाद में है।
+      During his reign, Ashoka also convened a historic Dhamma Sangiti in Pataliputra. This was the third such Sangiti after the Buddha's Mahaparinirvana. It was held in 251 BCE and was presided over by Moggaliputta Tissa. Following this Sangiti, several Theravadas were sent abroad to propagate the Dhamma, leading to the spread of Buddhism in Asian countries. Consequently, even today, there are a significant number of Buddhists in those countries.
       <br><br>
-      देवानांप्रिय प्रियदर्शी सम्राट अशोक ने किस देश में कौन स्थविर को धम्म के प्रचार के लिए भेजे गए उसकी जानकारी:
+      Devanampriya Priyadarshi Information about which Sthavira was sent to which country by Emperor Ashoka to propagate Dhamma:
       <br><br>
-      1) मज्झिन्तिक स्थविर- काश्मीर एवं गंधार
+      1) Majjhintik Sthavira- Kashmir and Gandhara
 
-      2) महारक्षित स्थविर- यवन (यूनान)
+      2) Maharakshita Sthavira – Yavana (Greece)
 
-      3) मज्झिम स्थविर- हिमालय देश
+      3) Majjhim Sthavir- Himalayan country
 
-      4) धम्मरक्षित स्थविर- अपरांतक
+      4) Dhammarakshit Sthavir-Aparantaka
 
-      5) महाधम्मरक्षित स्थविर- महाराष्ट्र
+      5) Mahadhammrakshit Sthavir- Maharashtra
 
-      6) महादेव स्थविर- महिषमंडल ( मैसूर या मांधाता)
+      6) Mahadev Sthavira- Mahishamandal (Mysore or Mandhata)
 
-      7) रक्षित स्थविर- वनवासी (उत्तर कन्नड)
+      7) Rakshit Sthavira – Forest dweller (Uttar Kannada)
 
-      8) सोण स्थविर और  उत्तर स्थविर- सुवर्णभूमि ( पेगू  तथा मौलमीन)
+      8) Son Sthavir and Uttar Sthavir- Suvarnabhumi (Pegu and Moulmein)
 
-      9) महेन्द्र स्थविर- श्रीलंका (सिंहल)
+      9) Mahendra Sthavir- Sri Lanka (Sinhala)
 
-      10) संघमित्रा भिकखुणी - श्रीलंका ( सिंहल)
+      10) Sanghamitra Bhikkhuni - Sri Lanka (Sinhala)
       <br><br>
-      सम्राट ने अपने पुत्र  महेंद्र  और  पुत्री संघमित्रा को धम्म प्रचार के लिए समर्पित किए इसलिए सच्चे अर्थ में वह धम्म दायद है ।
+      The Emperor dedicated his son Mahendra and daughter Sanghamitra to the propagation of Dhamma, and therefore, in the true sense, he is a Dhamma Daida.
       <br><br>
-      देवानांप्रिय प्रियदर्शी सम्राट अशोक के इस महान कार्य के लिए पूरा बौद्ध जगत उनका ऋणी है।
+      The entire Buddhist world is indebted to the Devanampriya Priyadarshi Emperor Ashoka for this great work.
       <br><br>
-      नमो बुद्धाय🙏🙏🙏
+      Namo Buddhaya 🙏🙏🙏
     </div>
 
     <div id="msg4" style="display: none;">
-      बोधिपक्षिय धम्म कितने है?
+      How many Bodhipaksiya Dhamma are there?
       <br>
-      बोधिपक्षिय धम्म 37 है।
+      Bodhipaksiya Dhamma is 37.
       <br>
-      कौन से 37?
+      Which 37?
       <br>
-      (1) चार सतीपठ्ठान:<br>
-      - कायानुपस्सी - कायानुदर्शन
-      - वेदनानुपस्सी - वेदनानुदर्शन -
-      - चित्तानुपस्सी - चित्तानुदर्शन
-      - धम्मानुपस्सी- धम्मानुदर्शन
+      (1) Four Satipathan:<br>
+      - Kayanupassi - Kayanudharshan
+      - Vedanupassi - Vedanudarshan -
+      - Chittanupassi - Chittanudarshan
+      - Dhammanupassi- Dhammanudarshan
       <br>
-      (2) चार सम्यक प्रहाण:<br>
-      - अनोत्पन्न पुण्यकर्मों को उत्पन्न करना जो अपने अंदर अच्छाई नहीं है, वो उत्पन्न हो।
+      (2) Four Samyak Prahana:<br>
+      - To generate ungenerated virtuous deeds. Let the goodness that is not within you be generated.
 
-      - उत्पन्न पुण्यकर्मों की वृद्धि करना जो अपने अंदर अच्छाई है उसका अधिक से अधिक संवर्धन करे।
-      - उत्पन्न पाप कर्मों का नाश करना जो अपने अंदर बुराई है उसको नष्ट करे।
-      - अनोत्पन्न पाप कर्मो को न उत्पन्न होने देना जो अपने अंदर बुराई नहीं है वो उत्पन्न न होने पाए।
+      - To increase the virtuous deeds that are generated. Cultivate the goodness that is within you as much as possible.
+      - To destroy ungenerated sinful deeds. Destroy the evil that is within you.
+      - To prevent ungenerated sinful deeds from arising. Let the evil that is not within you be generated.
       <br>
-      (3) चार ऋद्धि पाद:<br>
-      - छन्द ऋद्धि , शुभ-मंगल इच्छा उत्पन्न करना (चुनाव करना)
-      - वीर्य ऋद्धि, मंगल उत्साह उत्पन्न करना।
-      - चित्त ऋद्धि, प्रशांत चित्त का उत्पन्न करना। (समाधि)
-      - मीमांसा ऋद्धि, विश्लेषण कौशल्य का उत्पन्न करना।
-      ये चार ऋद्धि पाद हैं।
+      (3) Four Riddhi Pada: <br>
+      - Chhand Riddhi, generating auspicious desires (making choices)
+      - Veerya Riddhi, generating auspicious enthusiasm.
+      - Chitta Riddhi, generating a peaceful mind (Samadhi)
+      - Mimamsa Riddhi, generating analytical skills.
+      These are the four Riddhi Pada.
       <br>
-      (4) पांच इन्द्रियां और (5) पांच बल:<br>
+      (4) Five senses and (5) five powers:<br>
 
-      - श्रद्धा इन्द्रिय + बल
-      - वीर्य इन्द्रिय + बल
-      - स्मृति इन्द्रिय + बल
-      - समाधि-इन्द्रिय + बल
-      - प्रज्ञा इन्द्रिय + बल
-      ये 5 इन्द्रिय और 5 बल हैं।
+      - Faith sense + power
+      - Semen sense + power
+      - Memory sense + power
+      - Concentration sense + power
+      - Wisdom sense + power
+      These are the five senses and five powers.
       <br>
-      (6) सात सम्बोध्यंग:<br>
+      (6) Seven Sambodhis:<br>
 
-      - सती (स्मृति) सम्बोध्यंग
-      - धम्म विचय (विश्लेषण) सम्बोध्यंग
-      - वीर्य सम्बोध्यंग,परिश्रम
-      - प्रीति सम्बोध्यंग
-      - प्रश्रब्धि सम्बोध्यंग( प्रशांति) सम्बोध्यंग
-      - समाधि सम्बोध्यंग
-      - उपेक्षा सम्बोध्यंग
+      - Sati (remembering) Sambodhi
+      - Dhamma thought (analysis) Sambodhi
+      - Veerya Sambodhi, diligence
+      - Prati Sambodhi
+      - Prasrabdhi Sambodhi (calmness) Sambodhi
+      - Samadhi Sambodhi
+      - Neglect Sambodhi
       <br>
-      ये 7 सात प्रकार के सम्बोध्यंग हैं
+      These are the seven types of Sambodhis
       <br>
-      (7) आठ अरिय आष्टांगिक मार्ग :<br>
+      (7) Eight Noble Eightfold Path:<br>
 
-      - सम्यक दृष्टि (दृष्टिकोण)
-      - सम्यक संकल्प
-      - सम्यक वाणी
-      - सम्यक कर्मांत
-      - सम्यक आजीविका
-      - सम्यक व्यायाम
-      - सम्यक स्मृति
-      - सम्यक समाधि
+      - Right View (viewpoint)
+      - Right Resolve
+      - Right Speech
+      - Right Action
+      - Right Livelihood
+      - Right Effort
+      - Right Mindfulness
+      - Right Concentration
       <br>
-      ये आठ अरिय आष्टांगिक मार्ग हैं।
+      These are the eight Noble Eightfold Path.
       <br>
-      ये सब मिलकर 37 बोधिपक्षिय धम्म हैं।
+      Together, these constitute the 37 Bodhipakshiya Dhammas.
       <br>
-      नमो बुद्धाय🙏🙏🙏
+      Namo Buddhaya 🙏🙏🙏
     </div>
 
     <div id="msg5" style="display: none;">
-      अनाथपिण्डिक के द्वारा बनाया गया जेतवन विहार में तथागत विहार करते थे। उस समय एक युवक ने प्रव्रज्या ग्रहण की और उसका नाम तिस्स रखा गया। तिस्स को दूसरे की निंदा करने की बुरी आदत थी। वह अनाथपिण्डिक  और  विशाखा  जैसे महादानियों की भी निंदा करता था। कारण हो या ना हो वह दूसरे की निंदा करना चुकता नहीं था। वह निंदा करने का कारण खोज लेता था। कोई कारण न मिले तो स्वयं कारण निर्मित कर लेता था। कोई  दान दे, तो निंदा करता था और  कोई दान दे तो कहता,-" अरे! यह भी कोई दान है! दान देना सीखना हो तो मेरे परिवार  से सीखो।" वह अपने परिवार की प्रशंसा में लगा रहता, शेष सारे संसार की निंदा।
+      The Tathagata resided in the Jetavana monastery built by Anathapindika. At that time, a young man took the monastic vows and was named Tissa. Tissa had a bad habit of criticizing others. He would criticize even great philanthropists like Anathapindika and Visakha. Whether there was a reason or not, he would always find a reason to criticize others. If he couldn't find one, he would create one himself. If someone gave alms, he would criticize them. If someone gave alms, he would say, "Hey! Is this even charity? If you want to learn to give alms, learn from my family." He would praise his own family and criticize the rest of the world.
       <br><br>
-      तिस्स की यह बुरी आदत की जानकारी भगवान के पास पहुंची।
-      भगवान ने तिस्स की उपस्थित में कहा-
-      "भिक्खुओ! दूसरों की निंदा दूसरों को नहीं अपना ही अहित करती है। यह दूसरों के बहाने अपनी छाती में ही छुरा धोंपने जैसा है।"
-      तिस्स भगवान की वाणी को सुन रहा था। वह तत्क्षण बोल उठा,- कोई दान न दे,तो हम कैसा भाव रखें? कोई  दुत्कारा, तो हम कैसा भाव रखे? कोई हमें तो दान नहीं देवे और  दूसरों को दान दे, तो हम कैसा भाव रखें?
+      Knowledge of Tissa's bad habit reached the Lord.
+
+      In Tissa's presence, the Lord said, "Monks! Criticizing others harms not others but yourself. It is like stabbing yourself in the chest under the guise of others."
+
+      Tissa was listening to the voice of God. He immediately said, “If no one donates, how should we behave?” If someone scolds you, how should we react? If someone does not donate to us and donates to others, then how should we behave?
       <br><br>
-      तस्स के प्रश्न के उत्तर में भगवान ने यह कहा-
+      In answer to Tassa's question, God said this-
       <br><br>
-      "ददन्ति ये यथासद्धं,
-      यथापसादनं जनो।
-      तत्थ यो च  मङ्कु होति,
-      परेसं पानभोजने।
-      न सो दिवा वा रत्तिं वा समाधिं अधिगच्छति। ।"
-      - धम्मपद
-      - लोग अपनी श्रद्धा भक्ति के अनुसार दान देते हैं। दूसरों  के खाने पीने को देख जो सह नहीं सकता, वह दिन या रात कभी भी एकाग्रता को प्राप्त नहीं  हो सकता।
+      "Dadanti ye yathasaddha,
+      Know as you like.
+      Tatth Yo Cha Manku Hoti,
+      Paresam paan bhojane.
+      Neither so diva nor rattin or samadhi adhigachhati. , - Dhammapada
+      - People donate according to their devotion and devotion. One who cannot tolerate watching others' eating and drinking can never achieve concentration, day or night.
       <br><br>
-      "यस्स चे तं समुच्छिन्नं  मूलधच्चं समूहतं।
-      स वे दिवा वा रत्तिं वा समाधिं अधिगच्छति। ।"
-      - धम्मपद
-      - जिसकी ऐसी ( उक्त जैसी) मनोवृति उच्छिन्न हो गई है, समूल नष्ट हो गई है, वही रात और  दिन ( सर्वदा ) एकाग्रता को प्राप्त करता है।
+      "Yassa che tan samucchinnam mooladhachcha samugatam.
+      Sa ve diva va ratim va samadhi adhigachhati."
+      - Dhammapada
+      - Only he who has eradicated such mental attitudes, completely destroyed, attains concentration day and night (always).
       <br><br>
-      भिक्खुओ! लोग अपनी श्रद्धा और  प्रसन्नता के अनुसार दान देते हैं। किसी को तुम्हें देना चाहिए, ऐसा नहीं है, ऐसी बाध्यता नहीं है, जिनकी जितनी श्रद्धा होगी, जिनकी जितनी प्रसन्नता होगी, लोग उतना ही देंगे, उसी हिसाब से देंगे। उनके पास कितना है और  कितना दिया, यह सवाल नहीं है। दूसरों की हैसियत  को देखकर, दूसरों के खाने-पीने को देख, जो सह नहीं सकता, वह दिन-रात न तो दिन में और न ही  रात में कभी भी समाधि को प्राप्त नहीं कर सकता है, एकाग्रचित नहीं हो सकता है। लेकिन  जिस की ऐसी मनोवृत्ति  उच्छिन्न  हो गई  है, समूल  नष्ट हो गई है, वह दिन हो या रात एकाग्रचित होता है।
-      <br><br>
-      तथागत ने कहा-
+      Monks! People give according to their faith and happiness. It is not that you must give to someone, nor is it an obligation. People will give according to their faith and happiness, according to their faith and happiness. They will give accordingly. It is not a question of how much they have or how much they have given. One who cannot tolerate seeing the status of others, seeing their food and drink, can never attain samadhi, cannot concentrate day and night. But the one whose such attitude has been uprooted, destroyed completely, remains concentrated whether it is day or night. <br><br>
+      The Tathagata said:
       <br>
-      " भिक्खुओ! यदि कोई भिक्खु चुटकी बजाने भर भी ही-<br>
+      "Bhikkhus! If a bhikkhu, even by snapping his fingers, <br>
 
-      पृथ्वी-कसिण की भावना करता है,<br>
+      imagines the earth-like substance, <br>
 
-      जल-कसिण की भावना करता है,<br>
+      imagines the water-like substance, <br>
 
-      तेज ( अग्नि )- कसिण की भावना करता है,<br>
+      imagines the fire-like substance, <br>
 
-      वायु-कसिण की भावना करता है,<br>
+      imagines the air-like substance, <br>
 
-      नील-कसिण की भावना करता है,<br>
+      imagines the blue-like substance, <br>
 
-      पीत-कसिण की भावना करता है,<br>
+      imagines the yellow-like substance, <br>
 
-      लोहित-कसिण की भावना करता है,<br>
+      imagines the red-like substance, <br>
 
-      अवदात ( श्वेत ) -कसिण की भावना करता है,<br>
+      imagines the white-like substance, <br>
 
-      आकाश-कसिण की भावना करता है,<br>
+      imagines the sky-like substance, <br>
 
-      विज्ञान-कसिण की भावना करता है,<br>
+      imagines the science-like substance, <br>
+
       <br><br>
-      इस प्रकार के भिक्खु को, हे भिक्खुओ! अरिक्तध्यानी कहते हैं, शास्ता के अनुशासन में रहने वाला, उनके उपदेश के अनुसार आचरण करने वाला वह भिक्षु व्यर्थ ही राष्ट्र- पिंड खाने वाला नहीं होता।"
+      This kind of bhikkhu, O bhikkhus, is called an Ariktadhyani; he who lives under the discipline of the Master and acts according to his teachings, is doing it in vain." He is not a devourer of the nation's flesh."
       <br><br>
-      उसी तरह, यदि कोई भिक्खु चुटकी बजाने भर भी ही-<br>
+      Similarly, if a bhikkhu, even with the slightest snap of his fingers—<br>
 
-      "सम्यक -दृष्टि की भावना करता है,<br>
+      "Conscious of right view,<br>
 
-      सम्यक- संकल्प की भावना करता है,<br>
+      Conscious of right resolve,<br>
 
-      सम्यक- वाणी की भावना करता है,<br>
+      Conscious of right speech,<br>
 
-      सम्यक- कर्मान्त की भावना करता है,<br>
+      Conscious of right action,<br>
 
-      सम्यक- आजीविका की भावना करता है,<br>
+      Conscious of right livelihood,<br>
 
-      सम्यक- व्यायाम की भावना करता है,<br>
+      Conscious of right exercise,<br>
 
-      सम्यक- स्मृति की भावना करता है,<br>
+      Conscious of right mindfulness,<br>
 
-      सम्यक-समाधि की भावना करता है,<br>
+      Conscious of right concentration,<br>
+
       <br><br>
-      इस प्रकार के भिक्खु को, हे भिक्खुओ! अरिक्तध्यानी कहते हैं, शास्ता के अनुशासन में रहने वाला, उनके उपदेश के अनुसार आचरण करने वाला वह भिक्खु व्यर्थ ही राष्ट्र- पिंड खाने वाला नहीं होता।"
+      Such a bhikkhu, O bhikkhus! is called an Ariktadhyani. He who lives under the discipline of the Master and acts according to his teachings, is not a devourer of the nation's flesh in vain."
       <br><br>
-      नमो बुद्धाय🙏🙏🙏<br><br>
-      <b>Ref:<b> क्षणिक वग्ग: अंगुत्तर निकाय
+      Namo Buddhay🙏🙏🙏<br><br>
+      <b>Ref:<b> Transient Vagg: Anguttara Nikaya
     </div>
 
     <div id="msg6" style="display: none;">
-      भगवान गौतमबुद्ध से प्रश्न पूछा गया कि क्या आप सब पर समान रूप से करूणा भाव रखते हैं, यदि हां तो किसी को बहुत लाभ होता है, किसी को मध्यम तो कोई कोई धर्म लाभ से वंचित रह जाता है, ऐसा क्यों? आपकी मंगलमय करूणा का प्रभाव सब पर एक जैसा क्यों नहीं होता?
+      Lord Gautama Buddha was asked, "Do you have equal compassion for everyone? If so, why do some benefit greatly, some moderately, and some are deprived of the benefits of the Dharma? Why is this so? Why doesn't the effect of your auspicious compassion be the same for everyone?"
       <br><br>
-      भगवान ने उसे एक किसान का उदाहरण देते हुए समझाया कि उसके पास तीन तरह की जमीन है—
-      1) बहुत उपजाऊ
-      2) मध्यम उपजाऊ
-      3) बिल्कुल उसर-बंजर।
+      The Lord explained, citing the example of a farmer who has three types of land:
+
+      1) Very fertile
+
+      2) Moderately fertile
+
+      3) Completely barren.
       <br><br>
-      ऐसे में वह सबसे पहले उपजाऊ जमीन पर बीज डालता है, उसके बाद मध्यम में और सबसे अंत में उसर-बंजर में। बीज वही है और उतनी ही मेहनत और लगन से डाला जाता है। लेकिन फसल एक सी नहीं होती।
+      In such a situation, he first sows seeds on fertile land, then on medium-fertile land, and finally on barren land. The seed is the same, and it is sown with the same effort and dedication. But the harvest is not the same.
       <br><br>
-      इस प्रकार मेरे पास भी तीन प्रकार के लोग धर्म सीखने आते हैं। एक तो बहुत गंभीर साधक साधिकायें, जो उपजाऊ जमीन के समान है। उनमें जो बीज पडेगा, तुरंत फलदायक होगा। क्योंकि वे पूरी श्रद्धा और लगन से काम में लग जाते हैं। दूसरे सामान्य गृहस्थ उपासक उपासिकायें जो अपने दैनिक सांसारिक कामों में लगे रहते हुए भी धर्म सीखते हैं। वे मध्यम खेत के समान है उनमें श्रद्धा और लगन तो है परंतु जीवन जगत की अनेक कठिनाइयां है। फिर भी वे धर्म मार्ग पर चलकर अपना मंगल साधते हैं। तीसरे कुछ ऎसे लोग हैं जो कर्म कांडों व अन्य जंजालों में उलझे होने के कारण धर्म को ठीक से ग्रहण नहीं करते। कोई कोई केवल सुन कर चला जाता है जरा भी अभ्यास नहीं करता तो वह धर्म से सदा वंचित रह जाता है। परंतु मेरी करुणा उनसब के लिए सदैव उतनी ही रहती है।
+      Similarly, three types of people come to me to learn Dharma. One is very serious, male and female practitioners, who are like fertile land. Any seed sown on them will immediately bear fruit, because they approach the work with complete devotion and dedication. Second, ordinary householders, devotees, and worshippers who learn the Dharma while engaged in their daily worldly chores. They are like the average farmer; they possess faith and devotion, but face many difficulties in life. Yet, they follow the path of Dharma and achieve their well-being. Third, there are those who, entangled in rituals and other entanglements, do not properly embrace the Dharma. Some merely listen and leave without even a little practice, and thus remain forever deprived of the Dharma. But My compassion for them all remains the same.
       <br><br>
-      भगवान ने एक और उदाहरण देते हुए समझाया कि किसी के पास तीन घडे हों। एक बिल्कुल छिद्र रहित, दूसरा सुक्ष्म छिद्र वाला और तीसरा बड़े छिद्र वाला। वह सबसे पहले बिना छिद्र वाले घडे में पानी भरता है, जो दिन भर उसके काम आता है। फिर दूसरे में भरता है, भले ही दिन भर न चले पर कुछ समय तक तो उसके काम आता है। तीसरा घडा वह इसलिए भरता है कि जितना भी पानी एकत्र हो वह उसके नहाने व बर्तन धोने के काम आ जाये।
+      God gave another example, explaining that someone has three pots: one completely without holes, the second with a small hole, and the third with a large hole. He first fills the pot without holes with water, which lasts him all day. Then he fills the second pot; even if it doesn't last the entire day, it still serves him for a while. He fills the third pot so that whatever water is collected can be used for bathing and washing utensils.
       <br><br>
-      बहुत गंभीर साधक साधिकायें पहले घडे के समान है। दूसरे घडे के समान सामान्य उपासक उपासिकायें है जो कठिनाई होते हुए भी धर्म धारण करते हैं। अन्यान्य कर्म कांडों में उलझे हुए लोग तीसरे घडे के समान है। वे जितना अभ्यास करेंगे, जितना ग्रहण करेंगे बस उतना ही लाभ होगा यद्यपि मेरी करूणा उनके प्रति भी उतनी ही है।
+      Very serious practitioners are like the first pot. The second pot is made up of ordinary devotees who adhere to the Dharma despite difficulties. Those entangled in other rituals are like the third pot. The more they practice and absorb, the more they will benefit, though my compassion for them is equal.
       <br><br>
-      भगवान द्वारा उपदेशित इन उदाहरणों से सबक लेकर साधकों हम भी धर्म मार्ग पर उपजाऊ क्षेत्र बन कर, श्रद्धा और लगन के साथ पांचों शीलों का कड़ाई से पालन करते हुए, सम्यक समाधि पुष्ट करें और अनित्यबोधिनी प्रज्ञा का गहराई से अभ्यास करते हुए अपने सदाचरण के बल पर अपनी सुगति निश्चित करें।
+      Taking lessons from these examples taught by the Lord, practitioners, let us also become fertile fields on the path of Dharma, strictly observing the five precepts with faith and devotion, strengthening right concentration, and deeply practicing the wisdom of Anityabodhini, ensuring our salvation through our good conduct.
       <br><br>
-      तथागत बुद्ध ने कहा-
-      भिक्खुओ,  कृषक- गृहपति  के लिए ये तीन  अविलंब  करने योग्य  कर्तव्य  हैं।
+      The Tathagata Buddha said:
+      Monks, these are the three duties that must be performed without delay for the farmer and the householder.
       <br><br>
-      कौन से तीन?
+      Which three?
       <br><br>
-      यहां, भिक्खुओ, कृषक-गृहपति जल्दी-जल्दी  खेत में हल जोत कर उसकी मिट्टी ठीक करता हैं, जल्दी- जल्दी खेत में हल जोत कर ठीक करके बीजों को बोता हैं, तथा जल्दी- जल्दी  बीजों बोकर जल्दी-जल्दी पानी देता भी हैं, बंद भी करता हैं। भिक्खुओ,  ये तीन कृषक- गृहपति के अविलंब करने योग्य  कर्तव्य हैं ।
+      Here, monks, the farmer-householder quickly plows the field and prepares the soil, quickly plows the field and sows the seeds, and after sowing the seeds, he quickly waters and closes the field. Monks, these are the three duties of the farmer-householder that must be performed immediately.
       <br><br>
-      भिक्खुओ, उस कृषक - गृहपति के पास ऐसा कोई  ॠद्धि बल या प्रताप नहीं हैं, जिससे वह यह कर सके कि आज ही मेरे धान उग जाए, कल दाने पड जाए और  परसों पक जाए।
-      भिक्खुओ, समय आता हैं जब उस कृषक- गृहपति के वे धान उगते हैं, उनमें दाने पडते भी हैं और  वे पकते भी हैं ।
+      Monks, that farmer-householder does not possess any such supernatural power or power that he can make his paddy grow today, bear grain tomorrow, and ripen the day after.
+      Monks, the time comes when the farmer-householder's paddy grows, bears grain, and ripens.
       <br><br>
-      इस प्रकार भिक्खुओ,  ये तीन  भिक्खु के करने योग्य  कर्तव्य हैं।
+      Thus, monks, these are the three duties of a monk.
       <br><br>
-      कौन से तीन?
+      Which three?
       <br><br>
-      अधिशील -संबंधी शिक्षा का ग्रहण,
-      अधिचित्त- संबंधी शिक्षा का ग्रहण,
-      तथा अधिप्रज्ञा- संबंधी शिक्षा का ग्रहण।
+      Accept the teachings related to the Adhisila,
+      Accept the teachings related to the Adhicitta,
+      And the teachings related to the Adhiprajna.
       <br><br>
-      भिक्खुओ, ये तीन भिक्खु के अविलंब  करने योग्य  कर्तव्य  हैं।
+      Bhikkhus, these three are the duties of a bhikkhu to be performed without delay.
       <br><br>
-      भिक्खुओ, उस भिक्खु का ऐसा कोई  ॠद्धि  बल या प्रताप  नहीं होता जिससे वह कह सके कि आज ही उपादान  रहित  हो मेरा चित्त आस्रव विमुक्त  हो जाए, कल हो जाए अथवा परसों हो जाए। लेकिन भिक्खुओ, समय आता है जब अधिशील, अधिचित्त तथा अधिप्रज्ञा संबंधी शिक्षाओं  के अनुसार आचरण करते- करते उपादान  रहित हो चित्त आस्रव विमुक्त  हो जाता है।
+      Bhikkhus, that bhikkhu does not possess any such power, strength, or brilliance that he can say, "Let my mind be free from the material world and free from the influences of the influx today, tomorrow, or the day after tomorrow." But bhikkhus, the time comes when, by practicing the teachings related to the Adhisila, Adhicitta, and Adhiprajna, the mind becomes free from the influences of the influx, free from the influences of the influx.
       <br><br>
-      इसलिए  भिक्खुओ, ठीक  इस प्रकार सीखना  चाहिए- श्रेष्ठतर शील -शिक्षा के लिए  हमारी तीव्र  इच्छा होगी, क्षेष्ठतर  चित्त- शिक्षा के लिए हमारी तीव्र  इच्छा होगी, क्षेष्ठतर  प्रज्ञा- शिक्षा के लिए  हमारी  तीव्र  इच्छा होगी। भिक्खुओ,  इसी प्रकार  तुम्हें  सीखना चाहिए।
+      Therefore, monks, this is exactly how you should learn: with a strong desire for the higher moral training, with a strong desire for the higher mental training, with a strong desire for the higher wisdom training. Monks, this is how you should learn.
       <br><br>
-      नमो बुद्धाय🙏🙏🙏<br>
-      <b> Ref:</b>अत्यावश्यक  सुत्त: अंगुत्तर निकाय
+      Namo Buddhaya 🙏🙏🙏<br>
+      <b> Ref:</b>Essential Sutta: Anguttara Nikaya
 
     </div>
 
     <div id="msg7" style="display: none;">
-      भिक्षुओ ! सोने के पांच मल होते हैं, जिनसे मैला हो सोना न मृदु होता है, न सुन्दर होता है, न चमक वाला होता है, और न व्यवहार के योग्य होता है। <br><br>
+      Monks! Gold has five impurities, and when tainted by them, gold becomes neither soft, nor beautiful, nor lustrous, nor fit for use. <br><br>
 
-      कौन से पांच ?<br><br>
+      Which five? <br><br>
 
-      भिक्षुओ ! काला लोहा (अयसक) सोना का मल होता है, जिनसे मैला हो सोना न मृदु होता है, न सुन्दर होता है, न चमक वाला होता है और न व्यवहार के योग्य होता है।<br><br>
+      Monks! Black iron (alayaka) is the impurity of gold, which makes the gold impure, neither soft, nor beautiful, nor lustrous, nor suitable for use.<br><br>
 
-      लोहा सोना का मल होता है, जिनसे मैला हो सोना न मृदु होता है, न सुन्दर होता है, न चमक वाला होता है और न व्यवहार के योग्य होता है।<br><br>
+      Iron is the impurity of gold, which makes the gold impure, neither soft, nor beautiful, nor lustrous, nor suitable for use.<br><br>
 
-      त्रिपु (जस्ता) सोना का मल होता है,
-      जिनसे मैला हो सोना न मृदु होता है, न सुन्दर होता है, न चमक वाला होता है और न व्यवहार के योग्य होता है।<br><br>
+      Tripu (zinc) is the impurity of gold,
+      which makes the gold impure, neither soft, nor beautiful, nor lustrous, nor suitable for use.<br><br>
 
-      सीसा सोना का मल होता है, जिनसे मैला हो सोना न मृदु होता है, न सुन्दर होता है, न चमक वाला होता है और न व्यवहार के योग्य होता है।<br><br>
+      Lead is the impurity of gold, which makes the gold impure, neither soft, nor beautiful, nor lustrous, nor suitable for use.<br><br>
 
-      चाँदी सोना का मल होता है, जिनसे मैला हो सोना न मृदु होता है, न सुन्दर होता है, न चमक वाला होता है और न व्यवहार के योग्य होता है।<br><br>
+      Silver is the impurity of gold, which makes the gold impure, neither soft, nor beautiful, nor lustrous, nor suitable for use.<br><br>
 
-      भिक्षुओ ! सोने के यही पांच मल होते हैं।<br><br>
+      Monks! These are the five impurities of gold.<br><br>
 
-      भिक्षुओ ! वैसे ही, चित्त के पांच मल (उपक्लेश) होते हैं, जिनसे मैला हो चित्त न मृदु होता है, न सुन्दर होता है, न चमक वाला होता है, और न अश्रव के क्षय करने के योग्य होता है।
+      Monks! Similarly, the mind has five impurities (sub-afflictions), which when polluted, make the mind neither soft, nor beautiful, nor lustrous, nor capable of being destroyed by the asrava.
       <br><br>
-      कौन से पांच ?
+      Which five?
       <br><br>
-      भिक्षुओ ! काम-छन्द चित्त का मल है,
-      जिनसे मैला हो चित्त न मृदु होता है, न सुन्दर होता है, न चमक वाला होता है, और न अश्रव के क्षय करने के योग्य होता है।
+      Monks! Lust and passion are the impurities of the mind,
+      which when polluted, make the mind neither soft, nor beautiful, nor lustrous, nor capable of being destroyed by the asrava.
       <br><br>
-      व्यापाद'(क्रोध, द्वेष) चित्त जिनसे मैला हो चित्त न मृदु होता है, न सुन्दर होता है, न चमक वाला होता है, और न अश्रव के क्षय करने के योग्य होता है।
+      Vyapada (anger, hatred), which pollute the mind, make it neither soft, nor beautiful, nor lustrous, nor capable of being destroyed by the asrava.
       <br><br>
-      आलस्य चित्त 'जिनसे मैला हो चित्त न मृदु होता है, न सुन्दर होता है, न चमक वाला होता है, और न अश्रव के क्षय करने के योग्य होता है।
+      The mind of laziness, which is impure, is neither soft, nor beautiful, nor lustrous, nor capable of being destroyed by the Asravas.
       <br><br>
-      औद्धत्य-कौकृत्य (उद्देग-खेद) चित्त जिनसे मैला हो चित्त न मृदु होता है, न सुन्दर होता है, न चमक वाला होता है, और न अश्रव के क्षय करने के योग्य होता है।
+      The mind of arrogance, which is impure, is neither soft, nor beautiful, nor lustrous, nor capable of being destroyed by the Asravas.
       <br><br>
-      विचिकित्सा''(संदेह) चित्त जिनसे मैला हो चित्त न मृदु होता है, न सुन्दर होता है, न चमक वाला होता है, और न अश्रव के क्षय करने के योग्य होता है।
+      The mind of doubt, which is impure, is neither soft, nor beautiful, nor lustrous, nor capable of being destroyed by the Asravas.
       <br><br>
-      भिक्षुओ ! यही चित्त के पांच मल हैं।
+      Monks! These are the five impurities of the mind.
       <br><br>
-      नमो बुद्धाय 🙏🙏🙏<br>
-      Ref: पठम किलेस सुत्त: संयुक्तनिकाय
+      Namo Buddhaya 🙏🙏🙏<br>
+      Ref: Pathama Kilesa Sutta: Samyutta Nikaya
     </div>
 
     <div id="msg8" style="display: none;">
-      2568 वर्ष पूर्व वैशाख पूर्णिमा की रात्रि को सिद्धार्थ गौतम को सम्बोधि प्राप्त हुई । सर्वज्ञता प्राप्त हुई। प्रकृति के रहस्यों को जान लिया। <br><br>
-      सर्वज्ञता का साक्षात्कार पाने पर भगवान बुद्ध ने प्रकृति की वास्तवता का परीक्षण किया और उन्हें स्पष्ट दीखने लगा कि, उनका यह ठोस प्रतीत होनेवाला शरीर वस्तुत: असंख्य -असंख्य परमाणुओं का, कलापों का पुंज मात्र हैं । ये कलाप परमाणुओं से भी नन्हे हैं और इनके आगे टुकडे नहीं हो सकते ।
+      2568 years ago, on the night of the full moon day of Vaishakh, Siddhartha Gautama attained enlightenment. He attained omniscience. He learned the secrets of nature. <br><br>
+      Upon attaining omniscience, Lord Buddha examined the reality of nature and it became clear to him that his seemingly solid body was actually a mass of countless atoms, called Kalapas. These Kalapas are even smaller than atoms and cannot be further divided.
       <br><br>
-      सारनाथ में भगवान बुद्ध ने  पांच परिव्राजक को ( कौण्डिन्य, वप्प, भद्दिय, महानाम और अश्वजित ) अनुभव कराया कि सारा मानव शरीर कलापों से बना हुआ हैं और प्रत्येक कलाप उत्पन्न होकर नष्ट हो जाता हैं- उप्पजित्वा-निरूझन्ति ।
+      At Sarnath, Lord Buddha made five wandering monks (Kaundinya, Vappa, Bhaddiya, Mahanama, and Ashwajit) realize that the entire human body is made up of Kalapas, and each Kalapa is born and then destroyed - Uppajitva-Nirujanti.
       <br><br>
-      यह कलाप भी इकाई न होकर एक समूह हैं, जो निम्न भौतिक तत्वओं से बना हैं :
+      These Kalapas are not a unit but a group, composed of the following physical elements:
       <br>
-      1) पृथ्वी धातु  ( धातु याने स्वभाव ) और उसके गुणधर्म - जैसे - हल्का,  भारी - प्रसारण शक्ति ।
+      1) Earth metal (Dhatu means nature) and its properties—such as light, heavy—expanding power.
       <br>
-      2) अग्नि धातु और उसके गुणधर्म - जैसे - ठंडा, गरम -संतापन शक्ति ।
+      2) Fire metal and its properties—such as cold, hot—heating power.
       <br>
-      3) वायुधातु  और उसके गुणधर्म - जैसे - हलन चलन - संचालन शक्ति ।
+      3) Air metal and its properties—such as movement and conduction power.
       <br>
-      4) आप धातु और उसके गुणधर्म - जैसे - बांधना - संयोजन शक्ति ।
+      4) Water metal and its properties—such as binding and combining power.
       <br><br>
-      इस तरह,  ये चार धातु और उनके चार गुणधर्म मिलाकर आठ कलापों के समूह को अष्टकलाप का नाम बुद्ध ने दिया ।
-      भौतिक जगत का नन्हे से नन्हा कण कलाप हैं । एक कलाप तब बनता हैं, जबकी उपरोक्त आठों तत्व, जो कि वस्तुतः गुणधर्म स्वभाव हैं, एक साथ एकत्रित होते हैं ।
-      यह अष्टकलाप पुंज अविरत गति से बिना रुके गतिमान रहते हैं। उदय और व्यय की इस प्रक्रिया के कारण संवेदना अनुभव होती है। ठोस लगता हुआ प्रत्येक पदार्थ भी तरंग मात्र है।
-      इस सत्य अनुभव को तथागत ने वर्णित किया-
+      Thus, Buddha named the group of eight Kalapas, combining these four metals and their four properties.
+
+      The smallest particle in the physical world is a Kalapa. A Kalapa is formed when the above eight elements, which are actually properties and natures, come together.
+
+      These eight kālapas (beams of action) move without stopping at a constant speed. This process of arising and subsiding creates sensation. Even seemingly solid objects are merely waves.
+
+      The Tathāgata described this true experience:
+
       <br><br>
-      " सब्बो पज्जलितो लोको,
-         सब्बो लोको पकम्पितो ।"
+      "All the worlds are pajjalito,
+
+      all the worlds are pakampito."
+
       <br><br>
-      भगवान बुद्ध ने साक्षात्कार किया कि ये कलापों का प्रतिक्षण अगणित बार परिवर्तन हो रहा हैं, संगठन -विघटन हो रहा हैं, और यह क्रम निरंतर निर्बाध चल रहा है। ये कलाप शक्ति के स्त्रोत प्रवाह हैं ।
+      Lord Buddha experienced that these kālapas are changing countless times every moment, combining and disintegrating, and this sequence continues uninterrupted. These kālapas are the source flow of energy.
       <br><br>
-      नमो बुद्धाय🙏🏻🙏🏻🙏🏻
+      Namo Buddhaya 🙏🏻🙏🏻🙏🏻
     </div>
 
     <div id="msg9" style="display: none;">
-      धम्म (शुद्ध धर्म) के दो प्रमुख पक्ष हैं- पहला सैद्धांतिक पक्ष यानी मूल पाठ जिसे परियत्ति कहते हैं और दूसरा व्यावहारिक यानी प्रायोगिक पक्ष जिसे पटिपत्ति कहते हैं।
+      The Dhamma (pure religion) has two major aspects: the theoretical aspect, the original text, called Pariyatti, and the practical aspect, called Patipatti.
       <br>
-      बुद्ध-वचनों का दैनिक जीवन में अभ्यास ही पटिपत्ति है। यही धर्म का वास्तविक प्रचार वाहन है। धम्म की वास्तविक लोकप्रियता राजकीय संरक्षण या लोगों द्वारा सैद्धांतिक पक्ष की स्वीकृति मात्र से नहीं थी, बल्कि इसलिए थी कि भगवान बुद्ध ने मन को शुद्ध करने की विद्या- विपस्सना साधना के अभ्यास की विधा स्पष्ट रूप से सिखायी।
+      Practicing the Buddha's teachings in daily life is Patipatti. This is the true propagation vehicle of the Dharma. The true popularity of the Dhamma was not due to state patronage or public acceptance of the theoretical aspect, but rather because the Buddha clearly taught the practice of Vipassana meditation, a technique for purifying the mind.
       <br><br>
-      उन्होंने हमारे दु:ख का कारण बताया तथा कारण को मिटा कर वास्तविक शांति की अनुभूति करने का मार्ग दिखाया। धम्म के सुस्पष्ट, सुनिश्चित, हितकारी, सहज ज्ञात होने वाले, यहीं और अभी फल देने वाले, क्रमश: मुक्ति के लक्ष्य की ओर ले जाने वाले पहलू ने विभिन्न वर्ग के लोगों को अपनी ओर आकर्षित किया, जिसके फलस्वरूप धम्म विश्वव्यापी हुआ।
+      He revealed the cause of our suffering and showed the path to realizing true peace by eliminating the cause. The Dhamma's clear, certain, beneficial, easily perceived, fruitful here and now, and gradually leading to the goal of liberation attracted people from various walks of life, resulting in its worldwide spread.
       <br><br>
-      इस मुक्ति के मार्ग में परियत्ति और पटिपत्ति दोनों का अपना महत्त्व है। दोनों एक साथ चलें तो प्रगति ज्यादा से ज्यादा होती चली जाती है।
+      Both Pariyatti and Patipatti have their own importance on this path to liberation. When both are pursued together, progress becomes greater and greater.
+
       <br><br>
-      🦌 एक हिरन का दृष्टांत 🦌
+      🦌 The Parable of a Deer 🦌
       <br><br>
-      एक हिरन था। जिसकी एक ही आंख थी। उसी से ही वह इस दुनिया को देख पाता था । कहीं कुछ खाने-पीने का प्रसंग आता तो अनेक बार वहां मुँह मारता जिधर वह देख नहीं पाता था। इसलिए वह सदैव बड़ा सजग रहता था।
+      There was a deer. It had only one eye. It could see the world through that eye. Whenever it came to eating or drinking, it would often bite where it couldn't see. Therefore, it was always very alert.
       <br><br>
-      एक दिन वह समुद्र के किनारे चहल-कदमी कर रहा था और उसे समुद्र के परली तरफ जिधर उसकी आंख थी एक बड़ा सुंदर पदार्थ दिखायी दिया। वह टस-से-मस हुए बिना उसे देखे जा रहा था। तभी एक समुद्री जहाज तट के करीब आ रहा था। उस जहाज के यात्रीगण उस समुद्र तट को देखकर बहुत खुश हो रहे थे उनमें से कई का ध्यान उस हिरन की तरफ आकृष्ट हुआ। जो दूरबीन से देखने पर बड़ा सुंदर प्रतीत होता था।
+      One day, it was walking along the seashore and saw a beautiful object on the other side of the sea, where its eye was. It stared at it without moving a moment. Just then, a ship approached the shore. The passengers on the ship were delighted to see the beach. Many of them noticed the deer, which looked very beautiful when viewed through a telescope.
       <br><br>
-      वैसे तो हिरन इधर-उधर भागते रहते हैं परंतु यह एक टक होकर किसी चीज को देखते जा रहा था। ऐसे सुंदर हिरन को पाने की दृष्टि से एक यात्री ने अपने सामान में से बंदूक निकाली और हिरन पर दाग दी। हिरन वहीं पर धराशायी हो गया। एक हिरन अपनी दूसरी आँख से देखे जाने वाले दृश्यों से निश्चिंत हो गया था। इसे यह आभास हो रहा था कि उसे समुद्र की तरफ की दिशा से कोई खतरा नहीं है। अपनी इस भूल के कारण उसे अपने प्राणों से हाथ धोना पड़ा।
+      While deer usually run around, this one seemed to be staring intently at something. A passenger, determined to capture such a beautiful deer, took a gun from his luggage and fired at it. The deer collapsed on the spot. One deer, reassured by the sights it saw with its other eye, was convinced it faced no danger from the sea. This mistake cost it its life.
       <br><br>
-      यह उदाहरण इसलिए दिया गया है परियत्ति, पटिपत्ति और पटिवेधन- इन तीनों का समागम होता है। परियत्ति से अभिप्राय- बुद्धवाणी से है और पटिपत्ति का अभिप्राय उसके अनुसार ध्यान करने से है। पटिवेधन से अभिप्राय- साधना की गहराई में प्रवेश करने से लिया जाता है जिससे कि साधना का अंतिम लक्ष्य प्राप्त हो सके।
+      This example is given because Pariyatti, Patipatti, and Pativedhan are all combined. Pariyatti refers to the Buddha's teachings, and Patipatti refers to meditating in accordance with them. Pativedhan refers to delving deeply into spiritual practice to achieve its ultimate goal.
       <br><br>
-      भगवान बुद्ध के समय में उनकी वाणी को लोग अपने आचरण में उतारते और ध्यान में पुष्ट होकर अंतिम अवस्था भी प्राप्त कर लेते थे। भगवान साधकों की शंकाओं का उन्मूलन करते। बुद्धवाणी साधकों के लिए मार्गदर्शक है। परियत्ति का पर्याप्त मात्रा में ज्ञान आवश्यक है जिससे कि समझ में आ सके कि पटिपत्ति किस तरह से करनी है।
+      During the time of Lord Buddha, people would put his teachings into practice and, strengthened in meditation, attain the ultimate state. The Lord would dispel the doubts of seekers. The Buddha's teachings are a guide for seekers. Adequate knowledge of Pariyatti is essential to understand how to practice Patipatti.
       <br><br>
-      बहुत बार ऐसा देखा गया है कि साधना (पटिपत्ति) भगवान की वाणी के सर्वथा अनुरूप नहीं होती जिससे कि साधना सफल नहीं हो पाती। यह प्रसंग ऐसे ही दिखता है जैसे ऊपर बताये गये हिरन का है जो केवल एक ही दिशा में समुद्र के परले की ओर अपना सारा समय बिताना चाहता था। उसके कभी ध्यान में भी नहीं आया कि समुद्र की दिशा की तरफ से ऐसी चीज हो सकती है जो उसके लिए हानिकारक सिद्ध हो।
+      It has often been observed that spiritual practice (Pattipatti) does not completely conform to the words of the Lord, resulting in unsuccessful practice. This incident resembles the one described above about the deer, who wanted to spend all his time in one direction, toward the other side of the ocean. It never even occurred to him that something could be coming from that direction of the ocean that could prove harmful to him.
       <br><br>
-      इसलिए पटिपत्ति पर आरूढ़ साधक के लिए परियत्ति का ज्ञान भी साधना-मार्ग में सही दिशा एवं प्रगति के लिए आवश्यक है।- सत्यनारायण गोयनका
+      Therefore, for a practitioner of Pattipatti, knowledge of Pariyatti is also essential for the correct direction and progress on the path of spiritual practice. - Satyanarayan Goenka
       <br><br>
-      नमो बुद्धाय🙏🙏🙏
+      Namo Buddhaya 🙏🙏🙏
     </div>
 
     <!-- Start Bootstrap Popup model -->

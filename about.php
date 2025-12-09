@@ -1247,7 +1247,9 @@
                     <h2 class="elementor-heading-title elementor-size-default">Meditation &amp; Positivity for a Better Life</h2>
                   </div>
                   <div class="elementor-element elementor-element-79c7643 elementor-invisible elementor-widget elementor-widget-text-editor" data-id="79c7643" data-element_type="widget" data-settings="{&quot;_animation&quot;:&quot;slideInLeft&quot;}" data-widget_type="text-editor.default">
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut et massa mi. Aliquam in Pellentesque urna. Pellentesque sit amet sapien fringilla, mattis ligula consectetur, ultrices mauris.</p>
+                    <p>Meditation, trains the mind to be still, aware, and wise.
+                      Positivity, arises naturally when the mind is free from anger, attachment, fear, and ignorance.
+                      Together, they create a life filled with peace, compassion, clarity, and true happiness.</p>
                   </div>
                 </div>
                 <div class="elementor-element elementor-element-1819cb2 e-con-full e-flex e-con e-child" data-id="1819cb2" data-element_type="container">
@@ -1365,7 +1367,11 @@
                 <h2 class="elementor-heading-title elementor-size-default">Daily Practice</h2>
               </div>
               <div class="elementor-element elementor-element-7b80424 elementor-widget__width-initial elementor-invisible elementor-widget elementor-widget-text-editor" data-id="7b80424" data-element_type="widget" data-settings="{&quot;_animation&quot;:&quot;slideInDown&quot;}" data-widget_type="text-editor.default">
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut et massa mi. Aliquam in hendrerit urna. Pellentesque sit amet sapien fringilla, mattis ligula consectetur, ultrices mauris.</p>
+                <p>If you practice these Buddha-based habits daily, your life will gradually transform—not suddenly like magic, but slowly, gently, and deeply.
+                  <b> Buddha said:</b>
+                  “Drop by drop, the jar fills.”
+                  Meaning: every small effort creates a big change over time.
+                </p>
               </div>
             </div>
             <div class="elementor-element elementor-element-bc49c09 e-grid e-con-full e-con e-child" data-id="bc49c09" data-element_type="container">
@@ -1458,7 +1464,6 @@
                       <h2 class="elementor-heading-title elementor-size-default">What Our Clients Say</h2>
                     </div>
                     <div class="elementor-element elementor-element-2191890 elementor-widget__width-initial elementor-invisible elementor-widget elementor-widget-text-editor" data-id="2191890" data-element_type="widget" data-settings="{&quot;_animation&quot;:&quot;slideInLeft&quot;}" data-widget_type="text-editor.default">
-                      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut et massa mi. Aliquam in hendrerit urna.</p>
                     </div>
                   </div>
                 </div>
@@ -1599,13 +1604,19 @@
                                 <i class="fas fa-star"></i>
                                 <i class="fas fa-star"></i>
                               </div>
-                              <p class="text"> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut et massa mi. Aliquam in hendrerit urna. Pellentesque sit amet sapien fringilla, mattis ligula consectetur, ultrices mauris. Maecenas vitae mattis tellus. Nullam quis imperdiet augue. Vestibulum auctor ornare leo, non suscipit magna interdum eu. Curabitur pellentesque nibh nibh, at maximus ante fermentum sit amet. Curabitur pellentesque nibh nibh, at maximus ante fermentum sit amet. </p>
+                              <p class="text"> The Eightfold Path: Provides practical guidance to think, speak, and act wisely, turning knowledge into action.
+
+                                Ethical Conduct (Five Precepts): Encourages living without harming oneself or others, creating harmony in personal life and society.
+
+                                Impermanence, Non-Self, Karma: Teaches that clinging and ego are the root of suffering. Recognizing change and responsibility allows us to flow with life instead of resisting it.
+
+                                Compassion and Loving-Kindness: Reminds us that peace is not only personal—it grows when we care for others, dissolving fear, hatred, and isolation.</p>
                               <div class="cli-inffo">
                                 <div class="image">
-                                  <img decoding="async" src="wp-content/uploads/2025/10/Rectangle-4.svg" alt="client-img">
+                                  <img decoding="async" src="./assets/img/commonPhoto.jpg" alt="client-img" style="width:50px; height:auto; border-radius:50%;">
                                 </div>
                                 <div class="content">
-                                  <h4>Sarah Mitchell</h4>
+                                  <h4>Manish Singh</h4>
                                   <p>Client</p>
                                 </div>
                               </div>
@@ -1624,63 +1635,13 @@
                                 <i class="fas fa-star"></i>
                                 <i class="fas fa-star"></i>
                               </div>
-                              <p class="text"> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut et massa mi. Aliquam in hendrerit urna. Pellentesque sit amet sapien fringilla, mattis ligula consectetur, ultrices mauris. Maecenas vitae mattis tellus. Nullam quis imperdiet augue. Vestibulum auctor ornare leo, non suscipit magna interdum eu. Curabitur pellentesque nibh nibh, at maximus ante fermentum sit amet. Curabitur pellentesque nibh nibh, at maximus ante fermentum sit amet. </p>
+                              <p class="text"> The sacred principles of Buddha are a practical, timeless guide for transforming life from confusion and suffering into clarity, balance, and joy. They teach us to observe reality as it is, act with ethics, cultivate compassion, practice mindfulness, and develop wisdom. By following them, we nurture inner peace, emotional strength, self-awareness, and meaningful connections with others, creating a life of harmony, purpose, and freedom from unnecessary suffering. </p>
                               <div class="cli-inffo">
                                 <div class="image">
-                                  <img decoding="async" src="wp-content/uploads/2025/10/image-15-2.svg" alt="client-img">
+                                  <img decoding="async" src="./assets/img/commonPhoto.jpg" alt="client-img" style="width:50px; height:auto; border-radius:50%;">
                                 </div>
                                 <div class="content">
-                                  <h4>Alex Morgan</h4>
-                                  <p>Client</p>
-                                </div>
-                              </div>
-                              <div class="quote-icon"></div>
-                            </div>
-                          </div>
-                        </div>
-                        <div class="single-testimonial-items-2">
-                          <div class="ratting-items">
-                            <div class="client-info">
-                              <!-- <h5></h5>   -->
-                              <div class="star">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                              </div>
-                              <p class="text"> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut et massa mi. Aliquam in hendrerit urna. Pellentesque sit amet sapien fringilla, mattis ligula consectetur, ultrices mauris. Maecenas vitae mattis tellus. Nullam quis imperdiet augue. Vestibulum auctor ornare leo, non suscipit magna interdum eu. Curabitur pellentesque nibh nibh, at maximus ante fermentum sit amet. Curabitur pellentesque nibh nibh, at maximus ante fermentum sit amet. </p>
-                              <div class="cli-inffo">
-                                <div class="image">
-                                  <img decoding="async" src="wp-content/uploads/2025/10/image-16-2.svg" alt="client-img">
-                                </div>
-                                <div class="content">
-                                  <h4>Olivia Johnson</h4>
-                                  <p>Client</p>
-                                </div>
-                              </div>
-                              <div class="quote-icon"></div>
-                            </div>
-                          </div>
-                        </div>
-                        <div class="single-testimonial-items-2">
-                          <div class="ratting-items">
-                            <div class="client-info">
-                              <!-- <h5></h5>   -->
-                              <div class="star">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                              </div>
-                              <p class="text"> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut et massa mi. Aliquam in hendrerit urna. Pellentesque sit amet sapien fringilla, mattis ligula consectetur, ultrices mauris. Maecenas vitae mattis tellus. Nullam quis imperdiet augue. Vestibulum auctor ornare leo, non suscipit magna interdum eu. Curabitur pellentesque nibh nibh, at maximus ante fermentum sit amet. Curabitur pellentesque nibh nibh, at maximus ante fermentum sit amet. </p>
-                              <div class="cli-inffo">
-                                <div class="image">
-                                  <img decoding="async" src="wp-content/uploads/2025/10/Rectangle-5.svg" alt="client-img">
-                                </div>
-                                <div class="content">
-                                  <h4>Emily Jakes</h4>
+                                  <h4>Ashok Yadav</h4>
                                   <p>Client</p>
                                 </div>
                               </div>

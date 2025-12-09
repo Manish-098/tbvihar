@@ -79,14 +79,14 @@
       <div class="container">
         <div class="page-heading">
           <div class='breadcrumb-sub-title'>
-            <h1 class="wow fadeInUp" data-wow-delay=".3s">Places of Enlightenment</h1>
+            <h1 class="wow fadeInUp" data-wow-delay=".3s">Duddhist Pilgrimage Sites</h1>
           </div>
           <ul class="page-list">
             <li>
               <a href="index.html">Home</a>
             </li>
             <li>
-              <span>Places of Enlightenment</span>
+              <span>Duddhist Pilgrimage Sites</span>
             </li>
           </ul>
         </div>
@@ -125,10 +125,10 @@
                   <div class="col-md-4">
                     <div class="card mb-2">
                       <div class="d-flex flex-wrap" style="width: 100%;">
-                        <img src="./assets/img/bodhgaya1.jpg" class="card-img-top" alt="LumbaniTemple" style="width: 50%;">
-                        <img src="./assets/img/bodhgaya2.jpg" class="card-img-top" alt="LumbaniTemple" style="width: 50%;">
-                        <img src="./assets/img/bodhgaya3.jpg" class="card-img-top" alt="LumbaniTemple" style="width: 50%;">
-                        <img src="./assets/img/bodhgaya4.jpg" class="card-img-top" alt="LumbaniTemple" style="width: 50%;">
+                        <img src="./assets/img/bodhgaya1.jpg" class="card-img-top" alt="Bodhgaya" style="width: 50%;">
+                        <img src="./assets/img/bodhgaya2.jpg" class="card-img-top" alt="Bodhgaya" style="width: 50%;">
+                        <img src="./assets/img/bodhgaya3.jpg" class="card-img-top" alt="Bodhgaya" style="width: 50%;">
+                        <img src="./assets/img/bodhgaya4.jpg" class="card-img-top" alt="Bodhgaya" style="width: 50%;">
                       </div>
                       <div class="card-body">
                         <h5 class="card-title fw-bold">Bodh Gaya (India, Bihar)</h5>
@@ -143,10 +143,10 @@
                   <div class="col-md-4">
                     <div class="card mb-2">
                       <div class="d-flex flex-wrap" style="width: 100%;">
-                        <img src="./assets/img/sarnath1.jpg" class="card-img-top" alt="LumbaniTemple" style="width: 50%;">
-                        <img src="./assets/img/sarnath2.jpg" class="card-img-top" alt="LumbaniTemple" style="width: 50%;">
-                        <img src="./assets/img/sarnath3.jpg" class="card-img-top" alt="LumbaniTemple" style="width: 50%;">
-                        <img src="./assets/img/sarnath4.jpg" class="card-img-top" alt="LumbaniTemple" style="width: 50%;">
+                        <img src="./assets/img/sarnath1.jpg" class="card-img-top" alt="Sarnath" style="width: 50%;">
+                        <img src="./assets/img/sarnath2.jpg" class="card-img-top" alt="Sarnath" style="width: 50%;">
+                        <img src="./assets/img/sarnath3.jpg" class="card-img-top" alt="Sarnath" style="width: 50%;">
+                        <img src="./assets/img/sarnath4.jpg" class="card-img-top" alt="Sarnath" style="width: 50%;">
                       </div>
                       <div class="card-body">
                         <h5 class="card-title fw-bold">Sarnath (India, Uttar Pradesh) - First Teaching</h5>
@@ -163,10 +163,10 @@
                   <div class="col-md-4">
                     <div class="card mb-2">
                       <div class="d-flex flex-wrap" style="width: 100%;">
-                        <img src="./assets/img/kushinagar1.jpg" class="card-img-top" alt="LumbaniTemple" style="width: 50%;">
-                        <img src="./assets/img/kushinagar2.jpg" class="card-img-top" alt="LumbaniTemple" style="width: 50%;">
-                        <img src="./assets/img/kushinagar3.jpg" class="card-img-top" alt="LumbaniTemple" style="width: 50%;">
-                        <img src="./assets/img/kushinagar4.jpg" class="card-img-top" alt="LumbaniTemple" style="width: 50%;">
+                        <img src="./assets/img/kushinagar1.jpg" class="card-img-top" alt="Kushinagar" style="width: 50%;">
+                        <img src="./assets/img/kushinagar2.jpg" class="card-img-top" alt="Kushinagar" style="width: 50%;">
+                        <img src="./assets/img/kushinagar3.jpg" class="card-img-top" alt="Kushinagar" style="width: 50%;">
+                        <img src="./assets/img/kushinagar4.jpg" class="card-img-top" alt="Kushinagar" style="width: 50%;">
                       </div>
                       <div class="card-body">
                         <h5 class="card-title fw-bold">Kushinagar (India, Uttar Pradesh) - Parinirvana (Death)</h5>
@@ -193,10 +193,10 @@
                   <div class="col-md-4">
                     <div class="card mb-2">
                       <div class="d-flex flex-wrap" style="width: 100%;">
-                        <img src="./assets/img/rajgir1.jpg" class="card-img-top" alt="LumbaniTemple" style="width: 50%;">
-                        <img src="./assets/img/rajgir2.jpg" class="card-img-top" alt="LumbaniTemple" style="width: 50%;">
-                        <img src="./assets/img/rajgir3.jpg" class="card-img-top" alt="LumbaniTemple" style="width: 50%;">
-                        <img src="./assets/img/rajgir4.jpg" class="card-img-top" alt="LumbaniTemple" style="width: 50%;">
+                        <img src="./assets/img/rajgir1.jpg" class="card-img-top" alt="rajgir" style="width: 50%;">
+                        <img src="./assets/img/rajgir2.jpg" class="card-img-top" alt="rajgir" style="width: 50%;">
+                        <img src="./assets/img/rajgir3.jpg" class="card-img-top" alt="rajgir" style="width: 50%;">
+                        <img src="./assets/img/rajgir4.jpg" class="card-img-top" alt="rajgir" style="width: 50%;">
                       </div>
                       <div class="card-body">
                         <h5 class="card-title fw-bold">Rajgir (Bihar, India)</h5>
@@ -209,19 +209,38 @@
                     </div>
                   </div>
 
-                  <div class="col-md-4">
+                  <!-- <div class="col-md-4">
                     <div class="card mb-2">
                       <div class="d-flex flex-wrap" style="width: 100%;">
-                        <img src="./assets/img/kapilvastu1.jpg" class="card-img-top" alt="LumbaniTemple" style="width: 50%;">
-                        <img src="./assets/img/kapilvastu2.jpg" class="card-img-top" alt="LumbaniTemple" style="width: 50%;">
-                        <img src="./assets/img/kapilvastu3.jpg" class="card-img-top" alt="LumbaniTemple" style="width: 50%;">
-                        <img src="./assets/img/kapilvastu4.jpg" class="card-img-top" alt="LumbaniTemple" style="width: 50%;">
+                        <img src="./assets/img/kapilvastu1.jpg" class="card-img-top" alt="Kapilvastu" style="width: 50%;">
+                        <img src="./assets/img/kapilvastu2.jpg" class="card-img-top" alt="Kapilvastu" style="width: 50%;">
+                        <img src="./assets/img/kapilvastu3.jpg" class="card-img-top" alt="Kapilvastu" style="width: 50%;">
+                        <img src="./assets/img/kapilvastu4.jpg" class="card-img-top" alt="Kapilvastu" style="width: 50%;">
                       </div>
                       <div class="card-body">
                         <h5 class="card-title fw-bold">Kapilvastu (Nepal/India Border Area)</h5>
                         <p class="card-text">
                           Kapilvastu, located near the India–Nepal border, was the royal capital of the Shakya Kingdom and the place where Prince Siddhartha Gautama spent his early life before becoming the Buddha. Born into a royal family, Siddhartha lived in luxury under the care of his father, King Suddhodana, and mother, Queen Maya Devi (later raised by his stepmother Mahaprajapati Gautami). The palace was filled with comfort, music, gardens, and beauty
                         <p>Today, Kapilvastu stands as a symbol of Buddha’s early life, family ties, and the beginning of his spiritual search. Important archaeological remains such as the ruins of palaces, monasteries, and stupas help us connect to Buddha’s human journey — not just as a spiritual teacher, but as someone who once lived as a prince before choosing the path of compassion and wisdom for the benefit of all beings.</p>
+                        </p>
+                      </div>
+                    </div>
+                  </div> -->
+
+
+                  <div class="col-md-4">
+                    <div class="card mb-2">
+                      <div class="d-flex flex-wrap" style="width: 100%;">
+                        <img src="./assets/img/shravasti1.jpg" class="card-img-top" alt="shravasti" style="width: 50%;">
+                        <img src="./assets/img/shravasti2.jpg" class="card-img-top" alt="shravasti" style="width: 50%;">
+                        <img src="./assets/img/shravasti3.jpg" class="card-img-top" alt="shravasti" style="width: 50%;">
+                        <img src="./assets/img/shravasti4.jpg" class="card-img-top" alt="shravasti" style="width: 50%;">
+                      </div>
+                      <div class="card-body">
+                        <h5 class="card-title fw-bold">Shravasti (Uttar Pradesh, India) </h5>
+                        <p class="card-text">
+                          Shravasti, located in Uttar Pradesh, was one of the most important cities in the life of Gautama Buddha after his Enlightenment. It was here that the Buddha spent 24 rainy seasons—more than at any other place—making it a major center of teaching and spiritual practice. The peaceful monastery of Jetavana, donated by the wealthy merchant Anathapindika, became Buddha’s regular residence and a gathering place for monks and followers.
+                        <p>Today, Shravasti remains a major pilgrimage site for Buddhists worldwide. Ruins of Jetavana, ancient stupas, and meditation paths remind visitors of the time when the Buddha walked, taught, and spread peace here. Shravasti represents the heart of Buddhist teaching—where wisdom met humility, and where the Dharma took deep roots among ordinary people.</p>
                         </p>
                       </div>
                     </div>

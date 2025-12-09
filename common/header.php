@@ -22,7 +22,7 @@
                       <a href="about.php">About Us</a>
                     </li>
                     <li id="menu-item-6139" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6139">
-                      <a href="about.php">Activities</a>
+                      <a href="activities.php">Activities</a>
                     </li>
                     <li id="menu-item-6147" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-6147">
                       <a href="#">Gallery</a>
@@ -64,11 +64,14 @@
                         <li id="menu-item-25689" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-25689">
                           <a href="buddhistKing.php">buddhist Kings</a>
                         </li>
+                        <li id="menu-item-30178" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-30178">
+                          <a href="chakra.php">Ashok Chakra</a>
+                        </li>
                         <li id="menu-item-25689" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-25689">
                           <a href="branches.php">buddhist Branches</a>
                         </li>
                         <li id="menu-item-25689" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-25689">
-                          <a href="enlightenment.php">Place of Enlightenment</a>
+                          <a href="enlightenment.php">Duddhist Pilgrimage Sites</a>
                         </li>
                       </ul>
                     </li>
