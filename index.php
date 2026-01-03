@@ -4,9 +4,19 @@
 
 <head>
   <?php require("common/head.php"); ?>
+<<<<<<< HEAD
   <!--           ConveyThis Script Start         -->
   <script src="//cdn.conveythis.com/javascript/conveythis.js?api_key=pub_04d2def3669baca20cf89f32dff39c37"></script>
   <!--           ConveyThis Script End         -->
+=======
+  <style>
+    @media (max-width: 767px) {
+      .elementor-9322 .elementor-element.elementor-element-c954042 {
+        padding: 0px 0px 15px 0px !important;
+      }
+    }
+  </style>
+>>>>>>> 25369f0f3ba90576e3ad09724688969e23c2a0ec
 </head>
 
 <body class="home wp-singular page-template page-template-elementor_header_footer page page-id-9322 wp-embed-responsive wp-theme-peacealign elementor-default elementor-template-full-width elementor-kit-8 elementor-page elementor-page-9322">

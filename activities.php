@@ -858,6 +858,11 @@
         background-image: none !important;
       }
     }
+
+    .owl-carousel-slide-first{
+      width: 100%;
+      height: 400px;
+    }
   </style>
   <link rel="preconnect" href="https://fonts.googleapis.com/">
   <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
@@ -1166,7 +1171,7 @@
           <div class="offcanvas__top mb-5 d-flex justify-content-between align-items-center">
             <div class="offcanvas__logo">
               <a class="d-inline-block site-logo" href="https://wp.tonictheme.com/wp067">
-                <img src="wp-content/uploads/2025/10/Frame-1810.png" alt="" />
+                <img src="wp-content/uploads/2025/10/Frame-1810.png"  />
               </a>
             </div>
             <div class="offcanvas__close">
@@ -1213,370 +1218,203 @@
   <div id="content" class="site-content">
     <div class="container text-black my-3">
       <div class="row">
-        <div class="col-md-12 ">
-          <div class="card mb-2">
-            <div class="owl-carousel p-1">
-              <div><img src="./assets/img/Activities/hunger20251.jpeg" alt=""></div>
-              <div><img src="./assets/img/Activities/hunger20252.jpeg" alt=""></div>
-              <div><img src="./assets/img/Activities/hunger20253.jpeg" alt=""></div>
-              <div><img src="./assets/img/Activities/hunger20254.jpeg" alt=""></div>
-              <div><img src="./assets/img/Activities/hunger20255.jpeg" alt=""></div>
-              <div><img src="./assets/img/Activities/hunger20256.jpeg" alt=""></div>
-              <div><img src="./assets/img/Activities/hunger20257.jpeg" alt=""></div>
-              <div><img src="./assets/img/Activities/hunger20258.jpeg" alt=""></div>
-              <div><img src="./assets/img/Activities/hunger20259.jpeg" alt=""></div>
-              <div><img src="./assets/img/Activities/hunger202510.jpeg" alt=""></div>
-              <div><img src="./assets/img/Activities/hunger202511.jpeg" alt=""></div>
+        <div class="col-md-12 mb-5">
+            <div class="card" style="background-color:#6A1B1A;color: white;">
+              <div class="card-header">
+                Bodhgaya participating Agitation lead by All India Buddhist Forum, General Secretary Ayu. Akash Lama. During March 2025 participated relay hunger strike by All India Buddhist Forum to liberate Mahabodhi Mahavir Bodhgaya from the clutches of Hindus.
+              </div>
+              <div class="card-body">
+                  
+                <div class="owl-carousel p-1">
+                  <div><img src="./assets/img/Activities/hunger20251.jpeg" class="owl-carousel-slide-first" ></div>
+                  <div><img src="./assets/img/Activities/hunger20252.jpeg" class="owl-carousel-slide-first"></div>
+                  <div><img src="./assets/img/Activities/hunger20253.jpeg" class="owl-carousel-slide-first"></div>
+                  <div><img src="./assets/img/Activities/hunger20254.jpeg" class="owl-carousel-slide-first"></div>
+                  <div><img src="./assets/img/Activities/hunger20255.jpeg" class="owl-carousel-slide-first"></div>
+                  <div><img src="./assets/img/Activities/hunger20256.jpeg" class="owl-carousel-slide-first"></div>
+                  <div><img src="./assets/img/Activities/hunger20257.jpeg" class="owl-carousel-slide-first"></div>
+                  <div><img src="./assets/img/Activities/hunger20258.jpeg" class="owl-carousel-slide-first"></div>
+                  <div><img src="./assets/img/Activities/hunger20259.jpeg" class="owl-carousel-slide-first"></div>
+                  <div><img src="./assets/img/Activities/hunger202510.jpeg" class="owl-carousel-slide-first"></div>
+                  <div><img src="./assets/img/Activities/hunger202511.jpeg" class="owl-carousel-slide-first"></div>
+                </div>
+              </div>
+            </div>
+        </div>
+        <div class="col-md-12 mb-5">
+          <div class="card" style="background-color:#6A1B1A;color: white;">
+            <div class="card-header">
+              Dhamma Dixa Programme held on 2.10.2025 in Ahmedabad 
             </div>
             <div class="card-body">
-              <p class="card-text">
-              <p> During March 2025 participated relay hunger strike by All India Buddhist Forum to liberate Mahabodhi Mahavir Bodhgaya from the clutches of Hindus.
-              </p>
-              <p>
-                Add all photos of Bodhgaya participating Agitation lead by All India Buddhist Forum, General Secretary Ayu. Akash Lama.
-              </p>
-              </p>
+              <div class="owl-carousel p-1">
+                <div><img src="./assets/img/Dixa/dixa1.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa2.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa3.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa4.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa5.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa6.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa7.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa8.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa9.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa10.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa11.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa12.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa13.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa14.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa15.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa16.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa17.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa18.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa19.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa20.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa21.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa22.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa23.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa24.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa25.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa26.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa27.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa28.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa29.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa30.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa31.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa32.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Dixa/dixa33.jpeg" class="owl-carousel-slide-first"></div>
+              </div>
             </div>
           </div>
         </div>
-        <div class="col-md-12 ">
-          <div class="card mb-2">
-            <div class="owl-carousel p-1">
-              <div><img src="./assets/img/Dixa/dixa1.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa2.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa3.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa4.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa5.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa6.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa7.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa8.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa9.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa10.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa11.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa12.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa13.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa14.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa15.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa16.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa17.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa18.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa19.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa20.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa21.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa22.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa23.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa24.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa25.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa26.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa27.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa28.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa29.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa30.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa31.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa32.jpeg" alt=""></div>
-              <div><img src="./assets/img/Dixa/dixa33.jpeg" alt=""></div>
+        <div class="col-md-12 mb-5">
+          <div class="card" style="background-color:#6A1B1A;color: white;">
+            <div class="card-header">
+              Dhamma Nagar Yatra on the occasion of Buddha Purnima in the mega City Ahmedabad (Gujarat) 
             </div>
             <div class="card-body">
-              <p class="card-text">
-              <p> All photos of Dhamma Dixa Programme held on 2.10.2025 in Ahmedabad
-              </p>
-              </p>
+              <div class="owl-carousel p-1">
+                <div><img src="./assets/img/Purnima/Purnima1.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima2.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima3.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima4.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima5.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima6.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima7.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima8.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima9.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima10.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima11.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima12.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima13.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima14.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima15.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima16.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima18.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima19.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima20.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima21.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima22.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima23.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima24.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima25.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima26.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima27.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima28.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima29.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima30.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima31.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima32.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima33.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima34.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima35.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima36.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Purnima/Purnima37.jpeg" class="owl-carousel-slide-first"></div>
+              </div>
+            </div>            
+          </div>
+        </div>
+        <div class="col-md-12 mb-5">
+          <div class="card" style="background-color:#6A1B1A;color: white;">
+            <div class="card-header">
+              Agitation against Bihar Government demanding repeal of The BT Act 1949.
+            </div>
+            <div class="card-body">
+              <div class="owl-carousel p-1">
+                <div><img src="./assets/img/Bihar/Bihar1.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar2.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar3.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar4.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar5.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar6.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar7.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar8.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar9.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar10.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar11.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar12.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar13.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar14.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar15.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar16.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar17.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar18.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar19.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar20.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar21.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar22.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar23.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar24.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar25.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar26.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar27.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar28.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar29.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar30.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar31.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar32.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar33.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar34.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar35.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar36.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar37.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar38.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar39.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar40.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar41.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar42.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar43.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar44.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar45.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar46.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Bihar/Bihar47.jpeg" class="owl-carousel-slide-first"></div>
+              </div>
             </div>
           </div>
         </div>
-        <div class="col-md-12 ">
-          <div class="card mb-2">
-            <div class="owl-carousel p-1">
-              <div><img src="./assets/img/Purnima/Purnima1.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima2.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima3.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima4.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima5.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima6.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima7.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima8.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima9.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima10.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima11.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima12.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima13.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima14.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima15.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima16.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima18.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima19.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima20.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima21.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima22.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima23.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima24.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima25.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima26.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima27.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima28.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima29.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima30.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima31.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima32.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima33.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima34.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima35.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima36.jpeg" alt=""></div>
-              <div><img src="./assets/img/Purnima/Purnima37.jpeg" alt=""></div>
+        <div class="col-md-12 mb-5">
+          <div class="card" style="background-color:#6A1B1A;color: white;">
+            <div class="card-header">
+              Samner sibir in Kushinagar
             </div>
             <div class="card-body">
-              <p class="card-text">
-              <p>
-                Photos of Dhamma Nagar Yatra on the occasion of Buddha Purnima in the mega City Ahmedabad (Gujarat)
-              </p>
-              </p>
+              <div class="owl-carousel p-1">
+                <div><img src="./assets/img/Kushinagar/kushinagar1.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Kushinagar/kushinagar2.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Kushinagar/kushinagar3.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Kushinagar/kushinagar4.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Kushinagar/kushinagar5.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Kushinagar/kushinagar6.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Kushinagar/kushinagar7.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Kushinagar/kushinagar8.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Kushinagar/kushinagar9.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Kushinagar/kushinagar10.jpeg" class="owl-carousel-slide-first"></div>
+              </div>
             </div>
           </div>
         </div>
-        <div class="col-md-12 ">
-          <div class="card mb-2">
-            <div class="owl-carousel p-1">
-              <div><img src="./assets/img/Bihar/Bihar1.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar2.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar3.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar4.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar5.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar6.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar7.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar8.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar9.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar10.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar11.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar12.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar13.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar14.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar15.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar16.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar17.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar18.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar19.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar20.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar21.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar22.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar23.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar24.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar25.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar26.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar27.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar28.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar29.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar30.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar31.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar32.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar33.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar34.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar35.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar36.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar37.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar38.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar39.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar40.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar41.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar42.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar43.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar44.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar45.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar46.jpeg" alt=""></div>
-              <div><img src="./assets/img/Bihar/Bihar47.jpeg" alt=""></div>
-            </div>
-            <div class="card-body">
-              <p class="card-text">
-                Agitation against Bihar Government demanding repeal of The BT Act 1949.
-              </p>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-12 ">
-          <div class="card mb-2">
-            <div class="owl-carousel p-1">
-              <div><img src="./assets/img/Kushinagar/kushinagar1.jpeg" alt=""></div>
-              <div><img src="./assets/img/Kushinagar/kushinagar2.jpeg" alt=""></div>
-              <div><img src="./assets/img/Kushinagar/kushinagar3.jpeg" alt=""></div>
-              <div><img src="./assets/img/Kushinagar/kushinagar4.jpeg" alt=""></div>
-              <div><img src="./assets/img/Kushinagar/kushinagar5.jpeg" alt=""></div>
-              <div><img src="./assets/img/Kushinagar/kushinagar6.jpeg" alt=""></div>
-              <div><img src="./assets/img/Kushinagar/kushinagar7.jpeg" alt=""></div>
-              <div><img src="./assets/img/Kushinagar/kushinagar8.jpeg" alt=""></div>
-              <div><img src="./assets/img/Kushinagar/kushinagar9.jpeg" alt=""></div>
-              <div><img src="./assets/img/Kushinagar/kushinagar10.jpeg" alt=""></div>
-            </div>
-            <div class="card-body">
-              <p class="card-text">
-                Samner sibir in Kushinagar
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
     </div>
   </div>
-  <!-- #content -->
-  <footer class="footer-section footer-bg">
-    <div class="container">
-      <div class="footer-widgets-wrapper">
-        <div class="footer_rows ">
-          <div class=" first_about wow fadeInUp" data-wow-delay=".2s">
-            <div id="peacealign_footer_2_about_widget-1" class="single-footer-widget style-margin peacealign-widget-about">
-              <div class="single-footer-widget">
-                <div class="widget-head">
-                  <a href="index.html">
-                    <img src="wp-content/uploads/2025/10/Frame-1810.png" alt="">
-                  </a>
-                </div>
-                <div class="footer-content">
-                  <p> It is a long established fact that a reader will be distracted the readable content of a page when looking at its layouts. </p>
-                </div>
-              </div>
-            </div>
-            <div id="peacealign_social_share_widget-1" class="single-footer-widget style-margin peacealign-social-share-about">
-              <div class="social-share-widget">
-                <h4 class="widget-headline"></h4>
-                <ul class="social-icon style-03">
-                  <li>
-                    <a href="#">
-                      <i class="fab fa-facebook"></i>
-                    </a>
-                  </li>
-                  <li>
-                    <a href="#">
-                      <i class="fab fa-instagram"></i>
-                    </a>
-                  </li>
-                  <li>
-                    <a href="#">
-                      <i class="fab fa-linkedin-in"></i>
-                    </a>
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-          <!-- secon_about -->
-          <div class="fiab1 wow fadeInUp last_newsletter" data-wow-delay=".9s">
-            <div id="text-20" class="single-footer-widget ml-30 style-margin widget_text">
-              <h2 class="widgettitle">Contact</h2>
-              <div class="textwidget"></div>
-            </div>
-            <div id="peacealign_topbar_contact_info_widget-1" class="single-footer-widget ml-30 style-margin peacealign-widget-contact-info">
-              <div class="contact-info-area-5">
-                <div class="contact-info-items wow fadeInUp" data-wow-delay=".3s">
-                  <div class="icon">
-                    <i class="fas fa-map-marker-alt"></i>
-                  </div>
-                  <div class="content">
-                    <!-- <p></p> -->
-                    <h3>
-                      <a href="#">4821 Ridge Top Cir, USA.</a>
-                    </h3>
-                  </div>
-                </div>
-                <div class="contact-info-items wow fadeInUp" data-wow-delay=".3s">
-                  <div class="icon">
-                    <i class="fas fa-envelope"></i>
-                  </div>
-                  <div class="content">
-                    <!-- <p></p> -->
-                    <h3>
-                      <a href="#">peacealign@gmail.com</a>
-                    </h3>
-                  </div>
-                </div>
-                <div class="contact-info-items wow fadeInUp" data-wow-delay=".3s">
-                  <div class="icon">
-                    <i class="fas fa-phone-alt"></i>
-                  </div>
-                  <div class="content">
-                    <!-- <p></p> -->
-                    <h3>
-                      <a href="#">+91 7852545895</a>
-                    </h3>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <!-- secon1_about -->
-          <div class=" wow fadeInUp" data-wow-delay=".6s">
-            <div id="nav_menu-27" class="single-footer-widget style-margin widget_nav_menu">
-              <div class="widget-head">
-                <h5>Quick Link</h5>
-              </div>
-              <div class="menu-footer-menu-container">
-                <ul id="menu-footer-menu" class="menu">
-                  <li id="menu-item-26284" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-26284">
-                    <a href="index.html">Home</a>
-                  </li>
-                  <li id="menu-item-26285" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-2791 current_page_item menu-item-26285">
-                    <a href="index.html" aria-current="page">About</a>
-                  </li>
-                  <li id="menu-item-32286" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-32286">
-                    <a href="services/index.html">Services</a>
-                  </li>
-                  <li id="menu-item-26288" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-26288">
-                    <a href="gallery/index.html">Gallery</a>
-                  </li>
-                  <li id="menu-item-26286" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-26286">
-                    <a href="contact/index.html">Contact</a>
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-          <!-- secon2_about -->
-          <div class="fiab12 wow fadeInUp" data-wow-delay=".8s">
-            <div id="peacealign_footer_gallery_widget-1" class="single-footer-widget style-margin peacealign-widget-gallery">
-              <div class="widget-head">
-                <h5>Gallery</h5>
-              </div>
-              <div class="footer-gallery">
-                <div class="gallery-wrap">
-                  <div class="gallery-item">
-                    <div class="thumb">
-                      <a href="wp-content/uploads/2025/10/image-105.png" class="img-popup">
-                        <img src="wp-content/uploads/2025/10/image-105.png" alt="">
-                        <div class="icon">
-                          <i class="far fa-plus"></i>
-                        </div>
-                      </a>
-                    </div>
-                    <div class="thumb">
-                      <a href="wp-content/uploads/2025/10/image-106-2.png" class="img-popup">
-                        <img src="wp-content/uploads/2025/10/image-106-2.png" alt="">
-                        <div class="icon">
-                          <i class="far fa-plus"></i>
-                        </div>
-                      </a>
-                    </div>
-                    <div class="thumb">
-                      <a href="wp-content/uploads/2025/10/image-106-3.png" class="img-popup">
-                        <img src="wp-content/uploads/2025/10/image-106-3.png" alt="">
-                        <div class="icon">
-                          <i class="far fa-plus"></i>
-                        </div>
-                      </a>
-                    </div>
-                    <div class="thumb">
-                      <a href="wp-content/uploads/2025/10/image-107-1.png" class="img-popup">
-                        <img src="wp-content/uploads/2025/10/image-107-1.png" alt="">
-                        <div class="icon">
-                          <i class="far fa-plus"></i>
-                        </div>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </footer>
+  <!-- #content -->  
+    <?php require("common/footer.php"); ?>
   </div>
 
   <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
