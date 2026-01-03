@@ -1,5 +1,5 @@
 <!-- Header Area Start -->
-<header class="header-section-3">
+<header class="header-section-3" style="margin: 0; padding:0;">
   <div id="header-sticky" class="header-3">
     <div class="container-fluid container">
       <div class="mega-menu-wrapper">
@@ -100,7 +100,6 @@
                     </li>
                     <!-- Start Google Translator -->
                     <div id="google_translate_element" style="float: right; color:white !important;"></div>
-
                     <!-- End Google Translator -->
                   </ul>
 
