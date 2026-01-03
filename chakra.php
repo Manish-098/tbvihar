@@ -962,22 +962,6 @@
           </div>
           <p class="text d-none d-lg-block"> We understand better that enim ad minim veniam, consectetur adipis cing elit, sed do </p>
           <div class="mobile-menu fix mb-3"></div>
-          <div class="header-button mt-4">
-            <a href="#" class="theme-bttnn text-center">
-              <span> Buy Now
-                <!-- <i class="fas fa-arrow-right"></i>   -->
-              </span>
-            </a>
-          </div>
-          <div class="offcanvas__contact">
-            <h4>Contact Info</h4>
-            <div class="header-button mt-4">
-              <a href="#" class="theme-btn text-center">
-                <span> Buy Now <i class="fa-solid fa-arrow-right-long"></i>
-                </span>
-              </a>
-            </div>
-          </div>
         </div>
       </div>
     </div>
@@ -998,14 +982,14 @@
       <div class="container">
         <div class="page-heading">
           <div class='breadcrumb-sub-title'>
-            <h1 class="wow fadeInUp" data-wow-delay=".3s">History of Buddha </h1>
+            <h1 class="wow fadeInUp" data-wow-delay=".3s">About Ashoka Chakra </h1>
           </div>
           <ul class="page-list">
             <li>
               <a href="index.html">Home</a>
             </li>
             <li>
-              <span>History of Buddha</span>
+              <span>About Ashoka Chakra</span>
             </li>
           </ul>
         </div>

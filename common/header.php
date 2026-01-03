@@ -98,7 +98,21 @@
                     <li id="menu-item-6141" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6141">
                       <a href="contact.php">Contact</a>
                     </li>
+                    <!-- Start Google Translator -->
+                    <div id="google_translate_element" style="float: right; width:50px"></div>
+                    <script type="text/javascript">
+                      function googleTranslateElementInit() {
+                        new google.translate.TranslateElement({
+                          pageLanguage: 'en'
+                        }, 'google_translate_element');
+                      }
+                    </script>
+                    <script type="text/javascript"
+                      async src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
+                    </script>
+                    <!-- End Google Translator -->
                   </ul>
+
                 </div>
               </div>
             </div>

@@ -44,21 +44,9 @@
           </div>
           <p class="text d-none d-lg-block"> We understand better that enim ad minim veniam, consectetur adipis cing elit, sed do </p>
           <div class="mobile-menu fix mb-3"></div>
-          <div class="header-button mt-4">
-            <a href="#" class="theme-bttnn text-center">
-              <span> Buy Now
-                <!-- <i class="fas fa-arrow-right"></i>   -->
-              </span>
-            </a>
-          </div>
+
           <div class="offcanvas__contact">
             <h4>Contact Info</h4>
-            <div class="header-button mt-4">
-              <a href="#" class="theme-btn text-center">
-                <span> Buy Now <i class="fa-solid fa-arrow-right-long"></i>
-                </span>
-              </a>
-            </div>
           </div>
         </div>
       </div>

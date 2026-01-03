@@ -4,6 +4,9 @@
 
 <head>
   <?php require("common/head.php"); ?>
+  <!--           ConveyThis Script Start         -->
+  <script src="//cdn.conveythis.com/javascript/conveythis.js?api_key=pub_04d2def3669baca20cf89f32dff39c37"></script>
+  <!--           ConveyThis Script End         -->
 </head>
 
 <body class="home wp-singular page-template page-template-elementor_header_footer page page-id-9322 wp-embed-responsive wp-theme-peacealign elementor-default elementor-template-full-width elementor-kit-8 elementor-page elementor-page-9322">
@@ -1673,7 +1676,7 @@
   <!--Start Bootstrap Model -->
   <div class="modal fade" id="model" tabindex="-1">
     <div class="modal-dialog modal-dialog-centered ">
-      <div class="modal-content">
+      <div class="modal-content" style="width: 1000px;">
         <div class="modal-header">
           <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
         </div>
@@ -1689,7 +1692,7 @@
   <!--End Bootstrap Model -->
 
   <!-- Start Another Bootstrap Model -->
-  <div class="modal fade" id="myModal" tabindex="-1" aria-labelledby="myModalLabel" aria-hidden="true">
+  <!-- <div class="modal fade" id="myModal" tabindex="-1" aria-labelledby="myModalLabel" aria-hidden="true">
     <div class="modal-dialog " role="document">
       <div class="modal-content">
         <div class="modal-header">
@@ -1725,7 +1728,7 @@
         </div>
       </div>
     </div>
-  </div>
+  </div> -->
 
 
 
@@ -1742,29 +1745,28 @@
     }
 
 
-    document.addEventListener('DOMContentLoaded', function() {
-      var myModal = new bootstrap.Modal(document.getElementById('myModal'));
-      myModal.show();
-    });
+    // document.addEventListener('DOMContentLoaded', function() {
+    //   var myModal = new bootstrap.Modal(document.getElementById('myModal'));
+    //   myModal.show();
+    // });
 
-    document.getElementById("submit").addEventListener("click", function(event) {
-      event.preventDefault(); // stop default form submit
+    // document.getElementById("submit").addEventListener("click", function(event) {
+    //   event.preventDefault(); // stop default form submit
 
-      // --> Add optional validation (if needed)
-      let name = document.getElementById("name").value.trim();
-      let phone = document.getElementById("phone").value.trim();
+    // --> Add optional validation (if needed)
+    // let name = document.getElementById("name").value.trim();
+    // let phone = document.getElementById("phone").value.trim();
 
-      if (name === "" || phone === "") {
-        alert("Please fill required fields.");
-        return;
-      }
+    // if (name === "" || phone === "") {
+    //   alert("Please fill required fields.");
+    //   return;
+    // }
 
-      // Close modal
-      document.querySelector("#closebtn").click();
-
-      // Show message (optional)
-      alert("Form submitted successfully!");
-    });
+    // Close modal
+    // document.querySelector("#closebtn").click();
+    // // Show message (optional)
+    // alert("Form submitted successfully!");
+    // });
   </script>
 </body>
 
