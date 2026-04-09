@@ -99,7 +99,7 @@
                       <a href="contact.php">Contact</a>
                     </li>
                     <!-- Start Google Translator -->
-                    <div id="google_translate_element" style="float: right; color:white !important;"></div>
+                    <div id="google_translate_element" style="float: right;"></div>
                     <!-- End Google Translator -->
                   </ul>
 

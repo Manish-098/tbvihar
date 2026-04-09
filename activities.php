@@ -859,7 +859,7 @@
       }
     }
 
-    .owl-carousel-slide-first{
+    .owl-carousel-slide-first {
       width: 100%;
       height: 400px;
     }
@@ -1171,7 +1171,7 @@
           <div class="offcanvas__top mb-5 d-flex justify-content-between align-items-center">
             <div class="offcanvas__logo">
               <a class="d-inline-block site-logo" href="https://wp.tonictheme.com/wp067">
-                <img src="wp-content/uploads/2025/10/Frame-1810.png"  />
+                <img src="wp-content/uploads/2025/10/Frame-1810.png" />
               </a>
             </div>
             <div class="offcanvas__close">
@@ -1219,32 +1219,141 @@
     <div class="container text-black my-3">
       <div class="row">
         <div class="col-md-12 mb-5">
-            <div class="card" style="background-color:#6A1B1A;color: white;">
-              <div class="card-header">
-                Bodhgaya participating Agitation lead by All India Buddhist Forum, General Secretary Ayu. Akash Lama. During March 2025 participated relay hunger strike by All India Buddhist Forum to liberate Mahabodhi Mahavir Bodhgaya from the clutches of Hindus.
-              </div>
-              <div class="card-body">
-                  
-                <div class="owl-carousel p-1">
-                  <div><img src="./assets/img/Activities/hunger20251.jpeg" class="owl-carousel-slide-first" ></div>
-                  <div><img src="./assets/img/Activities/hunger20252.jpeg" class="owl-carousel-slide-first"></div>
-                  <div><img src="./assets/img/Activities/hunger20253.jpeg" class="owl-carousel-slide-first"></div>
-                  <div><img src="./assets/img/Activities/hunger20254.jpeg" class="owl-carousel-slide-first"></div>
-                  <div><img src="./assets/img/Activities/hunger20255.jpeg" class="owl-carousel-slide-first"></div>
-                  <div><img src="./assets/img/Activities/hunger20256.jpeg" class="owl-carousel-slide-first"></div>
-                  <div><img src="./assets/img/Activities/hunger20257.jpeg" class="owl-carousel-slide-first"></div>
-                  <div><img src="./assets/img/Activities/hunger20258.jpeg" class="owl-carousel-slide-first"></div>
-                  <div><img src="./assets/img/Activities/hunger20259.jpeg" class="owl-carousel-slide-first"></div>
-                  <div><img src="./assets/img/Activities/hunger202510.jpeg" class="owl-carousel-slide-first"></div>
-                  <div><img src="./assets/img/Activities/hunger202511.jpeg" class="owl-carousel-slide-first"></div>
+          <div class="card" style="background-color:#6A1B1A;color: white;">
+            <div class="card-header">
+              A team of 12 members of Trirashmi Buddha Virar charitable trust, Ahmedabad visited Dixa Bhumi, Nagpur, Maharashtra under the leadership of the President Ramesh Banker on 24.01.2026 The Team visited Dixa Bhumi and paid homage to Bodhisatav Baba Saheb Dr.Ahmedabad. The team visited Ven. Arya Nagarjun Sasai Suri at his Vihara at Ingora, Nagpur.The Team visited Mansar, the ancient Buddhist site near Nagpur. The team visited Lohagarh to see the development of Children University under development by Sanghkaya Foundation, Bhante Prashil Ratna Gautam.
+              The Team had a dhamma discussion with Ven. Bhadant Uday Bhadra from Kathmandu.
+              The team reached Chaparda, Jhan Bhumi on 24.01.2026 to join the Mbbs course conducted by Ven. Bhante Dr. Bodhi Ashok. The team stayed there for 3 days.
+            </div>
+            <div class="card-body">
+              <div class="owl-carousel p-1">
+                <div><img src="./assets/img/Activities/Ahmedabad1.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Activities/Ahmedabad2.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Activities/Ahmedabad3.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Activities/Ahmedabad4.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Activities/Ahmedabad5.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Activities/Ahmedabad6.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Activities/Ahmedabad7.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Activities/Ahmedabad8.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Activities/Ahmedabad9.jpeg" class="owl-carousel-slide-first"></div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad10.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad11.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad12.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad13.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad14.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad15.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad16.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad17.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad18.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad19.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad20.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad21.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad22.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad23.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad24.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad25.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad26.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad27.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad28.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad29.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad30.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad31.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad32.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad33.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad34.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad35.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad36.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad37.jpeg" class="owl-carousel-slide-first">
+                </div>
+                <div>
+                  <img src="./assets/img/Activities/Ahmedabad38.jpeg" class="owl-carousel-slide-first">
                 </div>
               </div>
             </div>
+          </div>
         </div>
         <div class="col-md-12 mb-5">
           <div class="card" style="background-color:#6A1B1A;color: white;">
             <div class="card-header">
-              Dhamma Dixa Programme held on 2.10.2025 in Ahmedabad 
+              Bodhgaya participating Agitation lead by All India Buddhist Forum, General Secretary Ayu. Akash Lama. During March 2025 participated relay hunger strike by All India Buddhist Forum to liberate Mahabodhi Mahavir Bodhgaya from the clutches of Hindus.
+            </div>
+            <div class="card-body">
+
+              <div class="owl-carousel p-1">
+                <div><img src="./assets/img/Activities/hunger20251.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Activities/hunger20252.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Activities/hunger20253.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Activities/hunger20254.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Activities/hunger20255.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Activities/hunger20256.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Activities/hunger20257.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Activities/hunger20258.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Activities/hunger20259.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Activities/hunger202510.jpeg" class="owl-carousel-slide-first"></div>
+                <div><img src="./assets/img/Activities/hunger202511.jpeg" class="owl-carousel-slide-first"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-12 mb-5">
+          <div class="card" style="background-color:#6A1B1A;color: white;">
+            <div class="card-header">
+              Dhamma Dixa Programme held on 2.10.2025 in Ahmedabad
             </div>
             <div class="card-body">
               <div class="owl-carousel p-1">
@@ -1288,7 +1397,7 @@
         <div class="col-md-12 mb-5">
           <div class="card" style="background-color:#6A1B1A;color: white;">
             <div class="card-header">
-              Dhamma Nagar Yatra on the occasion of Buddha Purnima in the mega City Ahmedabad (Gujarat) 
+              Dhamma Nagar Yatra on the occasion of Buddha Purnima in the mega City Ahmedabad (Gujarat)
             </div>
             <div class="card-body">
               <div class="owl-carousel p-1">
@@ -1329,7 +1438,7 @@
                 <div><img src="./assets/img/Purnima/Purnima36.jpeg" class="owl-carousel-slide-first"></div>
                 <div><img src="./assets/img/Purnima/Purnima37.jpeg" class="owl-carousel-slide-first"></div>
               </div>
-            </div>            
+            </div>
           </div>
         </div>
         <div class="col-md-12 mb-5">
@@ -1411,9 +1520,10 @@
             </div>
           </div>
         </div>
+
+      </div>
     </div>
-  </div>
-  <!-- #content -->  
+    <!-- #content -->
     <?php require("common/footer.php"); ?>
   </div>
 

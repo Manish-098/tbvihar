@@ -121,9 +121,112 @@
                     <div class="e-gallery-image elementor-gallery-item__image" data-thumbnail="./assets/img/videothumb1.png" data-width="300" data-height="225" aria-label="" role="img"></div>
                     <div class="elementor-gallery-item__overlay"></div>
                   </video>
+
+                  <video
+                    class=" e-gallery-item elementor-gallery-item elementor-animated-content rounded-3"
+                    src="./assets/video/video4.mp4"
+                    height="220px"
+                    controls
+                    data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="c2f153b" data-elementor-lightbox-title="video (3)"
+                    data-e-action-hash="#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MzI2MDQsInVybCI6Imh0dHBzOlwvXC93cC50b25pY3RoZW1lLmNvbVwvd3AwNjdcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjVcLzEwXC9pbWFnZS0xMDctMy5wbmciLCJzbGlkZXNob3ciOiJjMmYxNTNiIn0%3D">
+                    <!-- <a class="e-gallery-item elementor-gallery-item elementor-animated-content rounded-3" href="./assets/video/video1.mp4" data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="c2f153b" data-elementor-lightbox-title="image 107 (3)" data-e-action-hash="#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MzI2MDQsInVybCI6Imh0dHBzOlwvXC93cC50b25pY3RoZW1lLmNvbVwvd3AwNjdcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjVcLzEwXC9pbWFnZS0xMDctMy5wbmciLCJzbGlkZXNob3ciOiJjMmYxNTNiIn0%3D"> -->
+                    <div class="e-gallery-image elementor-gallery-item__image" data-thumbnail="./assets/img/videothumb1.png" data-width="300" data-height="225" aria-label="" role="img"></div>
+                    <div class="elementor-gallery-item__overlay"></div>
+                  </video>
+
+                  <video
+                    class=" e-gallery-item elementor-gallery-item elementor-animated-content rounded-3"
+                    src="./assets/video/video5.mp4"
+                    controls
+                    data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="c2f153b" data-elementor-lightbox-title="video (3)"
+                    data-e-action-hash="#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MzI2MDQsInVybCI6Imh0dHBzOlwvXC93cC50b25pY3RoZW1lLmNvbVwvd3AwNjdcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjVcLzEwXC9pbWFnZS0xMDctMy5wbmciLCJzbGlkZXNob3ciOiJjMmYxNTNiIn0%3D">
+                    <!-- <a class="e-gallery-item elementor-gallery-item elementor-animated-content rounded-3" href="./assets/video/video1.mp4" data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="c2f153b" data-elementor-lightbox-title="image 107 (3)" data-e-action-hash="#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MzI2MDQsInVybCI6Imh0dHBzOlwvXC93cC50b25pY3RoZW1lLmNvbVwvd3AwNjdcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjVcLzEwXC9pbWFnZS0xMDctMy5wbmciLCJzbGlkZXNob3ciOiJjMmYxNTNiIn0%3D"> -->
+                    <div class="e-gallery-image elementor-gallery-item__image" data-thumbnail="./assets/img/videothumb1.png" data-width="300" data-height="225" aria-label="" role="img"></div>
+                    <div class="elementor-gallery-item__overlay"></div>
+                  </video>
+
+                  <video
+                    class=" e-gallery-item elementor-gallery-item elementor-animated-content rounded-3"
+                    src="./assets/video/video6.mp4"
+                    height="220px"
+                    controls
+                    data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="c2f153b" data-elementor-lightbox-title="video (3)"
+                    data-e-action-hash="#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MzI2MDQsInVybCI6Imh0dHBzOlwvXC93cC50b25pY3RoZW1lLmNvbVwvd3AwNjdcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjVcLzEwXC9pbWFnZS0xMDctMy5wbmciLCJzbGlkZXNob3ciOiJjMmYxNTNiIn0%3D">
+                    <!-- <a class="e-gallery-item elementor-gallery-item elementor-animated-content rounded-3" href="./assets/video/video1.mp4" data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="c2f153b" data-elementor-lightbox-title="image 107 (3)" data-e-action-hash="#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MzI2MDQsInVybCI6Imh0dHBzOlwvXC93cC50b25pY3RoZW1lLmNvbVwvd3AwNjdcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjVcLzEwXC9pbWFnZS0xMDctMy5wbmciLCJzbGlkZXNob3ciOiJjMmYxNTNiIn0%3D"> -->
+                    <div class="e-gallery-image elementor-gallery-item__image" data-thumbnail="./assets/img/videothumb1.png" data-width="300" data-height="225" aria-label="" role="img"></div>
+                    <div class="elementor-gallery-item__overlay"></div>
+                  </video>
+
+                  <video
+                    class=" e-gallery-item elementor-gallery-item elementor-animated-content rounded-3"
+                    src="./assets/video/video7.mp4"
+                    height="220px"
+                    controls
+                    data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="c2f153b" data-elementor-lightbox-title="video (3)"
+                    data-e-action-hash="#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MzI2MDQsInVybCI6Imh0dHBzOlwvXC93cC50b25pY3RoZW1lLmNvbVwvd3AwNjdcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjVcLzEwXC9pbWFnZS0xMDctMy5wbmciLCJzbGlkZXNob3ciOiJjMmYxNTNiIn0%3D">
+                    <!-- <a class="e-gallery-item elementor-gallery-item elementor-animated-content rounded-3" href="./assets/video/video1.mp4" data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="c2f153b" data-elementor-lightbox-title="image 107 (3)" data-e-action-hash="#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MzI2MDQsInVybCI6Imh0dHBzOlwvXC93cC50b25pY3RoZW1lLmNvbVwvd3AwNjdcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjVcLzEwXC9pbWFnZS0xMDctMy5wbmciLCJzbGlkZXNob3ciOiJjMmYxNTNiIn0%3D"> -->
+                    <div class="e-gallery-image elementor-gallery-item__image" data-thumbnail="./assets/img/videothumb1.png" data-width="300" data-height="225" aria-label="" role="img"></div>
+                    <div class="elementor-gallery-item__overlay"></div>
+                  </video>
+
+                  <video
+                    class=" e-gallery-item elementor-gallery-item elementor-animated-content rounded-3"
+                    src="./assets/video/video8.mp4"
+                    controls
+                    data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="c2f153b" data-elementor-lightbox-title="video (3)"
+                    data-e-action-hash="#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MzI2MDQsInVybCI6Imh0dHBzOlwvXC93cC50b25pY3RoZW1lLmNvbVwvd3AwNjdcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjVcLzEwXC9pbWFnZS0xMDctMy5wbmciLCJzbGlkZXNob3ciOiJjMmYxNTNiIn0%3D">
+                    <!-- <a class="e-gallery-item elementor-gallery-item elementor-animated-content rounded-3" href="./assets/video/video1.mp4" data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="c2f153b" data-elementor-lightbox-title="image 107 (3)" data-e-action-hash="#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MzI2MDQsInVybCI6Imh0dHBzOlwvXC93cC50b25pY3RoZW1lLmNvbVwvd3AwNjdcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjVcLzEwXC9pbWFnZS0xMDctMy5wbmciLCJzbGlkZXNob3ciOiJjMmYxNTNiIn0%3D"> -->
+                    <div class="e-gallery-image elementor-gallery-item__image" data-thumbnail="./assets/img/videothumb1.png" data-width="300" data-height="225" aria-label="" role="img"></div>
+                    <div class="elementor-gallery-item__overlay"></div>
+                  </video>
+
+                  <video
+                    class=" e-gallery-item elementor-gallery-item elementor-animated-content rounded-3"
+                    src="./assets/video/video9.mp4"
+                    controls
+                    data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="c2f153b" data-elementor-lightbox-title="video (3)"
+                    data-e-action-hash="#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MzI2MDQsInVybCI6Imh0dHBzOlwvXC93cC50b25pY3RoZW1lLmNvbVwvd3AwNjdcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjVcLzEwXC9pbWFnZS0xMDctMy5wbmciLCJzbGlkZXNob3ciOiJjMmYxNTNiIn0%3D">
+                    <!-- <a class="e-gallery-item elementor-gallery-item elementor-animated-content rounded-3" href="./assets/video/video1.mp4" data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="c2f153b" data-elementor-lightbox-title="image 107 (3)" data-e-action-hash="#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MzI2MDQsInVybCI6Imh0dHBzOlwvXC93cC50b25pY3RoZW1lLmNvbVwvd3AwNjdcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjVcLzEwXC9pbWFnZS0xMDctMy5wbmciLCJzbGlkZXNob3ciOiJjMmYxNTNiIn0%3D"> -->
+                    <div class="e-gallery-image elementor-gallery-item__image" data-thumbnail="./assets/img/videothumb1.png" data-width="300" data-height="225" aria-label="" role="img"></div>
+                    <div class="elementor-gallery-item__overlay"></div>
+                  </video>
+
+                  <video
+                    class=" e-gallery-item elementor-gallery-item elementor-animated-content rounded-3"
+                    src="./assets/video/video10.mp4"
+                    height="220px"
+                    controls
+                    data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="c2f153b" data-elementor-lightbox-title="video (3)"
+                    data-e-action-hash="#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MzI2MDQsInVybCI6Imh0dHBzOlwvXC93cC50b25pY3RoZW1lLmNvbVwvd3AwNjdcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjVcLzEwXC9pbWFnZS0xMDctMy5wbmciLCJzbGlkZXNob3ciOiJjMmYxNTNiIn0%3D">
+                    <!-- <a class="e-gallery-item elementor-gallery-item elementor-animated-content rounded-3" href="./assets/video/video1.mp4" data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="c2f153b" data-elementor-lightbox-title="image 107 (3)" data-e-action-hash="#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MzI2MDQsInVybCI6Imh0dHBzOlwvXC93cC50b25pY3RoZW1lLmNvbVwvd3AwNjdcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjVcLzEwXC9pbWFnZS0xMDctMy5wbmciLCJzbGlkZXNob3ciOiJjMmYxNTNiIn0%3D"> -->
+                    <div class="e-gallery-image elementor-gallery-item__image" data-thumbnail="./assets/img/videothumb1.png" data-width="300" data-height="225" aria-label="" role="img"></div>
+                    <div class="elementor-gallery-item__overlay"></div>
+                  </video>
+
+                  <video
+                    class=" e-gallery-item elementor-gallery-item elementor-animated-content rounded-3"
+                    src="./assets/video/video11.mp4"
+                    controls
+                    data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="c2f153b" data-elementor-lightbox-title="video (3)"
+                    data-e-action-hash="#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MzI2MDQsInVybCI6Imh0dHBzOlwvXC93cC50b25pY3RoZW1lLmNvbVwvd3AwNjdcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjVcLzEwXC9pbWFnZS0xMDctMy5wbmciLCJzbGlkZXNob3ciOiJjMmYxNTNiIn0%3D">
+                    <!-- <a class="e-gallery-item elementor-gallery-item elementor-animated-content rounded-3" href="./assets/video/video1.mp4" data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="c2f153b" data-elementor-lightbox-title="image 107 (3)" data-e-action-hash="#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MzI2MDQsInVybCI6Imh0dHBzOlwvXC93cC50b25pY3RoZW1lLmNvbVwvd3AwNjdcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjVcLzEwXC9pbWFnZS0xMDctMy5wbmciLCJzbGlkZXNob3ciOiJjMmYxNTNiIn0%3D"> -->
+                    <div class="e-gallery-image elementor-gallery-item__image" data-thumbnail="./assets/img/videothumb1.png" data-width="300" data-height="225" aria-label="" role="img"></div>
+                    <div class="elementor-gallery-item__overlay"></div>
+                  </video>
+
+                  <video
+                    class=" e-gallery-item elementor-gallery-item elementor-animated-content rounded-3"
+                    src="./assets/video/video12.mp4"
+                    height="220px"
+                    controls
+                    data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="c2f153b" data-elementor-lightbox-title="video (3)"
+                    data-e-action-hash="#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MzI2MDQsInVybCI6Imh0dHBzOlwvXC93cC50b25pY3RoZW1lLmNvbVwvd3AwNjdcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjVcLzEwXC9pbWFnZS0xMDctMy5wbmciLCJzbGlkZXNob3ciOiJjMmYxNTNiIn0%3D">
+                    <!-- <a class="e-gallery-item elementor-gallery-item elementor-animated-content rounded-3" href="./assets/video/video1.mp4" data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="c2f153b" data-elementor-lightbox-title="image 107 (3)" data-e-action-hash="#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MzI2MDQsInVybCI6Imh0dHBzOlwvXC93cC50b25pY3RoZW1lLmNvbVwvd3AwNjdcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjVcLzEwXC9pbWFnZS0xMDctMy5wbmciLCJzbGlkZXNob3ciOiJjMmYxNTNiIn0%3D"> -->
+                    <div class="e-gallery-image elementor-gallery-item__image" data-thumbnail="./assets/img/videothumb1.png" data-width="300" data-height="225" aria-label="" role="img"></div>
+                    <div class="elementor-gallery-item__overlay"></div>
+                  </video>
+
                   <!-- </a> -->
-
-
                 </div>
               </div>
             </div>
